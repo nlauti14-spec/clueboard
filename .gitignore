@@ -1,0 +1,5 @@
+﻿# Local tools
+.claude/
+
+# Never commit personal progress backups
+*progress*.json

@@ -1,0 +1,16 @@
+{
+  "name": "Clueboard",
+  "short_name": "Clueboard",
+  "description": "Game-show style trivia clues, daily puzzles and boards.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#081046",
+  "theme_color": "#081046",
+  "icons": [
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
