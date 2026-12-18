@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Clueboard">
+<meta name="theme-color" content="#081046">
+<title>Clueboard</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* One visual world: a game-show night. Deep broadcast blue, gold dollar values, serif all-caps clues. Single column, phone first. */
+:root {
+  --bg: #081046;
+  --surface: #101d6e;
+  --cell: #1530b8;
+  --ink: #f4f6ff;
+  --mute: #a9b3e8;
+  --gold: #f4c542;
+  --line: rgba(190, 200, 255, .16);
+  --good: #37c98b; --warn: #f4c542; --orange: #f0904a; --bad: #ff6b6b;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --body: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --clue: "Libre Baskerville", Georgia, serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.45;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+body.locked { overflow: hidden; }
+#app, .overlay .wrap { max-width: 560px; margin: 0 auto; padding: 16px 16px 40px; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+h2, h3 { text-wrap: balance; }
+h3 { font-family: var(--display); font-size: 20px; letter-spacing: .5px; text-transform: uppercase; margin: 24px 0 10px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.center { text-align: center; }
+.fine { font-size: 13px; color: var(--mute); margin: 0; }
+.mt { margin-top: 16px; }
+.stack { display: flex; flex-direction: column; gap: 10px; }
+.row { display: flex; gap: 10px; }
+.row > * { flex: 1; }
+
+/* top bar */
+header.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; margin-bottom: 14px; }
+.logo { font-family: var(--display); font-size: 32px; font-weight: 700; color: var(--gold); letter-spacing: 1px; text-transform: uppercase; }
+.toptitle { font-family: var(--display); font-size: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; color: var(--mute); }
+.chip { font-size: 13px; font-weight: 600; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; white-space: nowrap; }
+.back { background: none; border: 0; color: var(--gold); font-weight: 600; font-size: 17px; padding: 8px 0; }
+
+/* cards */
+.card { display: block; width: 100%; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 0 0 10px; }
+.card h2 { margin: 0 0 4px; font-size: 19px; display: flex; align-items: center; gap: 8px; }
+.card p { margin: 0; color: var(--mute); font-size: 14px; }
+.card.hero { background: var(--cell); border-color: rgba(244, 197, 66, .45); padding: 20px 16px; }
+.card.hero h2 { font-size: 23px; }
+.card.flat { background: transparent; }
+.eyebrow { font-family: var(--display); font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); margin-bottom: 6px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.grid2 .card { margin: 0 0 10px; }
+.badge { background: var(--gold); color: var(--bg); font-size: 13px; font-weight: 700; border-radius: 999px; padding: 1px 8px; }
+
+/* buttons */
+.btn { display: block; width: 100%; background: var(--gold); color: #10153d; border: 0; border-radius: 10px; padding: 14px 16px; font-weight: 700; font-size: 16px; }
+.btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); font-weight: 600; }
+.link { background: none; border: 0; color: var(--mute); text-decoration: underline; font-size: 14px; padding: 8px; }
+
+/* clue panel */
+.panel { background: var(--cell); border-radius: 14px; padding: 18px 16px; display: flex; flex-direction: column; gap: 14px; margin-bottom: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
+.cluehead { display: flex; justify-content: space-between; align-items: center; font-family: var(--display); font-weight: 600; font-size: 15px; text-transform: uppercase; letter-spacing: .8px; color: var(--gold); }
+.dots { display: flex; gap: 6px; }
+.dot { width: 9px; height: 9px; border-radius: 50%; background: rgba(255, 255, 255, .22); }
+.dot.on { background: var(--gold); }
+.dot.past { background: rgba(244, 197, 66, .5); }
+.clue { font-family: var(--clue); text-transform: uppercase; font-size: 20px; line-height: 1.5; text-align: center; padding: 18px 2px; text-shadow: 2px 2px 0 rgba(0, 0, 0, .55); text-wrap: balance; }
+.clue.small { font-size: 15px; padding: 6px 0; }
+.hint { background: rgba(8, 16, 70, .45); border-left: 3px solid var(--gold); border-radius: 6px; padding: 10px 12px; font-size: 15px; }
+.hint b { color: var(--gold); margin-right: 6px; font-family: var(--display); text-transform: uppercase; letter-spacing: .5px; }
+.msg { font-size: 15px; color: #ffd5d5; margin: 0; }
+.ans { width: 100%; padding: 14px; font-size: 18px; border-radius: 10px; border: 2px solid transparent; background: #fff; color: #10153d; font-family: var(--body); }
+.ans:focus { border-color: var(--gold); outline: none; }
+.mc { display: grid; gap: 8px; }
+.choice { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 14px; font-size: 16px; font-weight: 600; text-align: left; }
+.choice:active { background: var(--surface); }
+.result { display: flex; justify-content: space-between; align-items: center; gap: 8px; border-radius: 10px; padding: 12px 14px; font-weight: 700; color: #0b1033; }
+.result.good { background: var(--good); } .result.warn { background: var(--warn); } .result.orange { background: var(--orange); } .result.bad { background: var(--bad); }
+.panel.center .result { justify-content: center; }
+.answer { display: flex; flex-direction: column; gap: 2px; text-align: center; }
+.answer span { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--mute); }
+.answer b { font-family: var(--clue); font-size: 20px; text-transform: uppercase; }
+
+/* board */
+.scorebar { display: flex; justify-content: space-between; margin-bottom: 10px; }
+.scorebar div { display: flex; flex-direction: column; }
+.scorebar small { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--mute); }
+.scorebar b { font-family: var(--display); font-size: 28px; font-variant-numeric: tabular-nums; color: var(--gold); }
+.scorebar div:last-child { text-align: right; }
+.neg { color: var(--bad) !important; }
+.board { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 3px; background: #000; padding: 4px; border-radius: 8px; }
+.cat { background: var(--cell); font-family: var(--display); font-weight: 700; font-size: clamp(9px, 2.7vw, 13px); line-height: 1.1; text-transform: uppercase; text-align: center; display: flex; align-items: center; justify-content: center; min-height: 58px; padding: 4px 2px; border-radius: 3px; overflow-wrap: break-word; min-width: 0; }
+.cell { background: var(--cell); color: var(--gold); border: 0; border-radius: 3px; font-family: var(--display); font-weight: 700; font-size: clamp(13px, 4.2vw, 22px); aspect-ratio: 1 / .78; padding: 0; min-width: 0; text-shadow: 2px 2px 0 rgba(0, 0, 0, .6); font-variant-numeric: tabular-nums; }
+.cell.used { background: #0b1550; position: relative; cursor: default; }
+.cell.used::after { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; background: currentColor; }
+.cell.used.good { color: var(--good); } .cell.used.warn { color: var(--warn); } .cell.used.orange { color: var(--orange); } .cell.used.bad { color: var(--bad); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: center; margin-top: 14px; font-size: 12px; color: var(--mute); }
+.legend i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+.legend .good { background: var(--good); } .legend .warn { background: var(--warn); } .legend .orange { background: var(--orange); } .legend .bad { background: var(--bad); }
+
+/* overlays */
+.overlay { position: fixed; inset: 0; z-index: 10; background: var(--bg); overflow-y: auto; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+.overlay.dim { background: rgba(4, 8, 35, .8); display: flex; align-items: center; }
+.overlay.dim .wrap { width: 100%; }
+.sheet { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+.sheet h2 { margin: 0 0 6px; font-size: 20px; }
+.sheet p { margin: 0 0 16px; color: var(--mute); }
+.bigtitle { font-family: var(--display); font-weight: 700; font-size: 40px; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); text-shadow: 3px 3px 0 rgba(0, 0, 0, .5); line-height: 1; }
+.panel p { margin: 0; }
+.bignum { font-family: var(--display); font-weight: 700; font-size: 56px; color: var(--gold); line-height: 1; font-variant-numeric: tabular-nums; }
+.squares { font-size: 22px; letter-spacing: 2px; }
+.progress { margin: 0 0 8px; font-size: 13px; color: var(--mute); text-transform: uppercase; letter-spacing: 1px; }
+
+/* daily result */
+.week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; margin-bottom: 8px; }
+.day span { font-size: 22px; display: block; }
+.day small { font-size: 11px; color: var(--mute); }
+.sharetext { width: 100%; min-height: 84px; margin-top: 10px; border-radius: 10px; padding: 10px; font: inherit; }
+
+/* drill & stats rows */
+.catrow { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; width: 100%; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-weight: 600; }
+.catrow .pct { font-size: 13px; color: var(--mute); font-weight: 500; font-variant-numeric: tabular-nums; }
+.catrow .bar { grid-column: 1 / -1; height: 5px; background: rgba(255, 255, 255, .1); border-radius: 3px; overflow: hidden; }
+.catrow .bar i { display: block; height: 100%; background: var(--gold); border-radius: 3px; }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; }
+.tile b { font-family: var(--display); font-size: 30px; color: var(--gold); font-variant-numeric: tabular-nums; }
+.tile small { color: var(--mute); font-size: 13px; }
+.gamerow { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; align-items: center; border-bottom: 1px solid var(--line); padding: 8px 2px; font-size: 14px; }
+.gamerow span:nth-child(2) { color: var(--mute); }
+.gamerow b { font-variant-numeric: tabular-nums; min-width: 70px; text-align: right; }
+
+.checkrow { display: flex; align-items: center; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-weight: 600; cursor: pointer; }
+.checkrow input { width: 20px; height: 20px; accent-color: var(--gold); flex: none; margin: 0; }
+.checkrow small { margin-left: auto; color: var(--mute); font-weight: 500; font-size: 13px; white-space: nowrap; }
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.seg button { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 6px; font-weight: 600; font-size: 15px; }
+.seg button.on { background: var(--gold); color: #10153d; border-color: var(--gold); }
+.btn.small { width: auto; padding: 8px 12px; font-size: 14px; }
+h4.sub { font-family: var(--display); font-size: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--mute); margin: 18px 0 8px; }
+@media (max-width: 380px) { .clue { font-size: 18px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="clues-batch4.js"></script>
+<script src="clues-batch5.js"></script>
+<script src="clues-batch6.js"></script>
+<script src="clues-batch7.js"></script>
+<script>
+// Clueboard starter clue set. Original clues written in the show's style.
+// Each clue: [clue, answer, [also accept], hint, [3 wrong choices]]
+// Clues are listed from easiest ($200) to hardest ($1000).
+const CATS = [
+  { k: "ush", n: "American History", c: [
+    ["In 1773 colonists protesting a tax dumped 342 chests of East India Company tea into this city's harbor", "Boston", ["Boston Tea Party", "Boston Harbor"], "It's the capital of Massachusetts.", ["Philadelphia", "New York", "Baltimore"]],
+    ["In 1803 the U.S. roughly doubled in size by buying this territory from Napoleon's France", "Louisiana Purchase", ["Louisiana", "Louisiana Territory"], "It's named for a French king.", ["Gadsden Purchase", "Oregon Territory", "Northwest Territory"]],
+    ["Critics mocked Secretary of State William Seward's 1867 purchase of this territory as his \"icebox\"", "Alaska", [], "It became the 49th state.", ["Hawaii", "Oregon", "Washington"]],
+    ["Elizabeth Cady Stanton co-organized this 1848 gathering in New York, often called the start of the U.S. women's rights movement", "Seneca Falls Convention", ["Seneca Falls"], "It's named for a town in upstate New York's Finger Lakes region.", ["Hartford Convention", "Constitutional Convention", "Continental Congress"]],
+    ["The 1848 Treaty of Guadalupe Hidalgo ended this war and gave the U.S. California", "Mexican-American War", ["Mexican War", "US-Mexican War", "Mexican American War", "US Mexican War"], "The losing country is the United States' southern neighbor.", ["War of 1812", "Spanish-American War", "Texas Revolution"]],
+  ]},
+  { k: "wh", n: "World History", c: [
+    ["In 1989 crowds began tearing down this barrier, which had split a German city since 1961", "Berlin Wall", ["Berlin"], "The city is now Germany's capital.", ["Iron Curtain", "Hadrian's Wall", "Maginot Line"]],
+    ["This 1215 charter forced England's King John to accept limits on royal power", "Magna Carta", ["Great Charter", "Magna Charta"], "Its name is Latin for \"great charter.\"", ["Bill of Rights", "Domesday Book", "Petition of Right"]],
+    ["Gandhi's 1930 march to the sea protested a British tax on this everyday substance", "Salt", ["salt tax", "salt march"], "It's on most dinner tables, next to the pepper.", ["Tea", "Cotton", "Sugar"]],
+    ["More than 1,500 people died when this \"unsinkable\" liner struck an iceberg in 1912", "Titanic", ["RMS Titanic"], "It sailed for the White Star Line.", ["Lusitania", "Britannic", "Andrea Doria"]],
+    ["This Chinese dynasty, founded in 1368 after the fall of the Mongol Yuan, built most of the Great Wall that survives today", "Ming", ["Ming dynasty"], "It's famous for blue-and-white porcelain.", ["Qing", "Han", "Tang"]],
+  ]},
+  { k: "cap", n: "World Capitals", c: [
+    ["Not Sydney or Melbourne: this planned city is Australia's capital", "Canberra", [], "It starts with C.", ["Perth", "Brisbane", "Adelaide"]],
+    ["Canada's capital sits on a river that shares its name", "Ottawa", [], "It's in the province of Ontario.", ["Toronto", "Montreal", "Quebec City"]],
+    ["Spain's Francisco Pizarro founded this Peruvian capital in 1535 as the \"City of Kings\"", "Lima", [], "It has four letters.", ["Cusco", "Quito", "Bogota"]],
+    ["In 1991 this planned city near the country's center replaced Lagos as Nigeria's capital", "Abuja", [], "It starts with A.", ["Kano", "Ibadan", "Port Harcourt"]],
+    ["At about 11,900 feet, this Bolivian city is the highest seat of national government in the world", "La Paz", ["lapaz"], "Its name is Spanish for \"peace.\"", ["Sucre", "Quito", "Cochabamba"]],
+  ]},
+  { k: "sci", n: "Science", c: [
+    ["This gas makes up about 78% of Earth's atmosphere", "Nitrogen", ["N2"], "Its chemical symbol is N.", ["Oxygen", "Argon", "Carbon dioxide"]],
+    ["Number 1 on the periodic table, it's the most abundant element in the universe", "Hydrogen", [], "Its chemical symbol is H.", ["Helium", "Oxygen", "Carbon"]],
+    ["This English naturalist sailed aboard HMS Beagle and later published \"On the Origin of Species\"", "Charles Darwin", ["Darwin"], "His last name starts with D.", ["Alfred Russel Wallace", "Gregor Mendel", "Thomas Huxley"]],
+    ["This unit of electrical resistance is named for a German physicist", "Ohm", ["ohms"], "Its symbol is the Greek letter omega.", ["Volt", "Ampere", "Watt"]],
+    ["Marie Curie named element 84 after her homeland", "Polonium", [], "Her homeland is Poland.", ["Radium", "Francium", "Curium"]],
+  ]},
+  { k: "lit", n: "Literature", c: [
+    ["\"Call me Ishmael\" opens this Herman Melville novel", "Moby-Dick", ["Moby Dick"], "It's named for a whale.", ["Billy Budd", "Typee", "The Old Man and the Sea"]],
+    ["This British author created the Belgian detective Hercule Poirot", "Agatha Christie", ["Christie"], "She's called the \"Queen of Crime.\"", ["Dorothy L. Sayers", "Arthur Conan Doyle", "P.D. James"]],
+    ["Big Brother is watching in this 1949 George Orwell novel", "1984", ["Nineteen Eighty-Four", "nineteen eighty four"], "Its title is a year.", ["We", "Anthem", "Animal Farm"]],
+    ["This Russian novelist wrote \"Crime and Punishment\" and \"The Brothers Karamazov\"", "Fyodor Dostoevsky", ["Dostoevsky", "Dostoyevsky", "Dostoevski"], "His first name is Fyodor.", ["Leo Tolstoy", "Anton Chekhov", "Ivan Turgenev"]],
+    ["Chinua Achebe took the title \"Things Fall Apart\" from a poem by this Irish poet", "W.B. Yeats", ["Yeats", "William Butler Yeats", "WB Yeats"], "The poem is \"The Second Coming.\"", ["James Joyce", "Seamus Heaney", "Oscar Wilde"]],
+  ]},
+  { k: "wo", n: "Word Origins", c: [
+    ["From the Greek for \"a going out,\" this word for a mass departure is also the 2nd book of the Bible", "Exodus", [], "It's the book where Moses leads the Israelites out of Egypt.", ["Genesis", "Diaspora", "Numbers"]],
+    ["From the Latin centum, this word means a period of 100 years", "Century", [], "It starts with C.", ["Decade", "Millennium", "Score"]],
+    ["Thomas More coined this word for an ideal society from Greek roots meaning \"no place\"", "Utopia", [], "It rhymes with \"myopia.\"", ["Arcadia", "Shangri-La", "Eden"]],
+    ["From the Arabic al-jabr, \"the reunion of broken parts,\" this branch of math balances equations", "Algebra", [], "It's where you solve for x.", ["Algorithm", "Geometry", "Calculus"]],
+    ["Captain Charles ______, an Irish land agent shunned by his neighbors in 1880, gave English this word for a protest refusal", "Boycott", [], "It starts with \"boy.\"", ["Sabotage", "Embargo", "Strike"]],
+  ]},
+  { k: "art", n: "Art & Artists", c: [
+    ["This Leonardo da Vinci portrait hangs behind bulletproof glass in the Louvre", "Mona Lisa", ["La Gioconda", "La Joconde"], "She's famous for her smile.", ["The Last Supper", "Salvator Mundi", "Lady with an Ermine"]],
+    ["This Dutch artist painted \"The Starry Night\" in 1889", "Vincent van Gogh", ["van Gogh", "Vincent"], "He famously cut off part of his own ear.", ["Rembrandt", "Johannes Vermeer", "Paul Gauguin"]],
+    ["A critic mocking Claude Monet's 1872 painting of a harbor at sunrise gave this art movement its name", "Impressionism", ["impressionist", "impressionists"], "Monet, Renoir and Degas belonged to it.", ["Realism", "Romanticism", "Pointillism"]],
+    ["Pablo Picasso and Georges Braque founded this movement known for fragmented, geometric forms", "Cubism", ["cubist"], "It's named for a three-dimensional shape.", ["Surrealism", "Fauvism", "Futurism"]],
+    ["This Norwegian painted \"The Scream\"", "Edvard Munch", ["Munch"], "His last name has five letters and starts with M.", ["Gustav Klimt", "Egon Schiele", "Wassily Kandinsky"]],
+  ]},
+  { k: "mus", n: "Music", c: [
+    ["A standard one of these instruments has 88 keys", "Piano", ["pianoforte", "grand piano"], "It's a keyboard instrument with hammers and strings.", ["Organ", "Harpsichord", "Accordion"]],
+    ["This Austrian prodigy composed \"The Magic Flute\" and died in 1791 at age 35", "Wolfgang Amadeus Mozart", ["Mozart"], "His middle name was Amadeus.", ["Joseph Haydn", "Ludwig van Beethoven", "Franz Schubert"]],
+    ["He wrote his Ninth Symphony, with its \"Ode to Joy,\" while almost completely deaf", "Ludwig van Beethoven", ["Beethoven"], "His first name was Ludwig.", ["Johannes Brahms", "Wolfgang Amadeus Mozart", "Johann Sebastian Bach"]],
+    ["Antonio Vivaldi's best-known work is this set of violin concertos named for times of the year", "The Four Seasons", ["Four Seasons", "Le quattro stagioni"], "Its title includes a number.", ["The Planets", "Water Music", "The Nutcracker"]],
+    ["Called the \"King of Ragtime,\" he composed \"The Entertainer\" and \"Maple Leaf Rag\"", "Scott Joplin", ["Joplin"], "He shares a last name with 1960s rock singer Janis.", ["Jelly Roll Morton", "W.C. Handy", "Eubie Blake"]],
+  ]},
+  { k: "body", n: "The Human Body", c: [
+    ["The femur, in the thigh, is the longest of these in the human body", "Bone", ["bones"], "An adult has 206 of them.", ["Muscle", "Tendon", "Ligament"]],
+    ["This organ's main job is to filter blood and make urine", "Kidney", ["kidneys"], "Most people have two, shaped like beans.", ["Liver", "Bladder", "Spleen"]],
+    ["The body's smallest bone, the stapes, is found in this part of the body", "Ear", ["middle ear", "the ear", "inner ear", "ears"], "It helps you hear.", ["Nose", "Wrist", "Toe"]],
+    ["The body's largest artery, it carries blood away from the heart's left ventricle", "Aorta", [], "It starts with A.", ["Carotid", "Femoral", "Vena cava"]],
+    ["These clusters of cells in the pancreas, named for a German pathologist, produce insulin", "Islets of Langerhans", ["islets", "Langerhans", "pancreatic islets", "islet cells"], "Their name compares them to small islands.", ["Peyer's patches", "Purkinje fibers", "Alveoli"]],
+  ]},
+  { k: "anc", n: "Ancient Times", c: [
+    ["This Greek city-state, Sparta's great rival, is named for its patron goddess", "Athens", [], "Today it's the capital of Greece.", ["Corinth", "Thebes", "Troy"]],
+    ["In A.D. 79 Mount Vesuvius buried this Roman city in ash", "Pompeii", ["Herculaneum"], "Its ruins near Naples are a major tourist site.", ["Ostia", "Carthage", "Syracuse"]],
+    ["He crossed the Rubicon in 49 B.C., starting a civil war", "Julius Caesar", ["Caesar"], "He was assassinated on the Ides of March.", ["Pompey", "Mark Antony", "Augustus"]],
+    ["This Carthaginian general led war elephants across the Alps", "Hannibal", ["Hannibal Barca"], "He fought Rome in the Second Punic War.", ["Hamilcar", "Scipio", "Hasdrubal"]],
+    ["This king of Babylon is known for a code of 282 laws carved on a stone pillar", "Hammurabi", ["Hammurapi", "Code of Hammurabi"], "His code is known for \"an eye for an eye.\"", ["Nebuchadnezzar II", "Sargon of Akkad", "Cyrus the Great"]],
+  ]},
+  { k: "pp", n: "Potent Potables", c: [
+    ["Mexican law requires this spirit to be made from blue agave", "Tequila", [], "It's often served with salt and lime.", ["Mezcal", "Rum", "Pisco"]],
+    ["Juniper berries give this spirit its signature flavor", "Gin", [], "It's often mixed with tonic.", ["Rum", "Vodka", "Ouzo"]],
+    ["Brewed from fermented rice, this Japanese drink is often called rice wine", "Sake", ["saki", "nihonshu"], "It has four letters.", ["Soju", "Shochu", "Mirin"]],
+    ["Only sparkling wine from this French region may legally use the region's name", "Champagne", [], "It gets popped on New Year's Eve.", ["Burgundy", "Bordeaux", "Alsace"]],
+    ["By U.S. law, bourbon must be aged in new charred containers made of this wood", "Oak", ["white oak", "american oak", "oak barrels"], "The tree grows from acorns.", ["Cedar", "Maple", "Hickory"]],
+  ]},
+  { k: "myth", n: "Mythology", c: [
+    ["King of the Greek gods, he ruled from Mount Olympus", "Zeus", [], "He threw thunderbolts.", ["Poseidon", "Hades", "Apollo"]],
+    ["In Norse myth, this hammer-wielding god is a son of Odin", "Thor", [], "Thursday is named for him.", ["Loki", "Baldur", "Tyr"]],
+    ["Opening her jar released evils into the world", "Pandora", [], "Her jar is often mistranslated as a \"box.\"", ["Persephone", "Psyche", "Medusa"]],
+    ["This Egyptian god of the dead is often shown with green skin, wrapped like a mummy", "Osiris", [], "His brother Set murdered him.", ["Anubis", "Ra", "Horus"]],
+    ["In Polynesian myth, this demigod fished up islands from the sea with a magic hook", "Maui", ["Māui"], "A Hawaiian island shares his name.", ["Tangaroa", "Tiki", "Pele"]],
+  ]},
+];
+
+// Final round clues: [category, clue, answer, [also accept], hint, [3 wrong choices]]
+const FINALS = [
+  ["U.S. States", "It's the only U.S. state whose name has just one syllable", "Maine", [], "It's the northeasternmost state.", ["Utah", "Iowa", "Ohio"]],
+  ["World Leaders", "In 1979 she became the first woman to serve as Britain's prime minister", "Margaret Thatcher", ["Thatcher"], "She was nicknamed the \"Iron Lady.\"", ["Theresa May", "Indira Gandhi", "Golda Meir"]],
+  ["Inventions", "In 1876 this Scottish-born inventor received a U.S. patent for the telephone", "Alexander Graham Bell", ["Bell", "Graham Bell"], "His last name is also something that rings.", ["Thomas Edison", "Elisha Gray", "Samuel Morse"]],
+  ["Space", "In 2006 the International Astronomical Union reclassified this body as a dwarf planet", "Pluto", [], "It was discovered in 1930 and shares its name with a Roman god of the underworld.", ["Ceres", "Eris", "Neptune"]],
+  ["Languages", "Revived as an everyday spoken language in the 1800s and 1900s, it's the official language of Israel", "Hebrew", ["modern hebrew"], "Most of the Old Testament was written in it.", ["Aramaic", "Yiddish", "Ladino"]],
+  ["Novels", "Its first sentence speaks of \"a truth universally acknowledged\"", "Pride and Prejudice", ["pride & prejudice"], "It features Elizabeth Bennet and Mr. Darcy.", ["Emma", "Sense and Sensibility", "Persuasion"]],
+];
+
+// ---------- Batch 2 (Nov 2026) ----------
+CATS.push(
+  { k: "pres", n: "U.S. Presidents", c: [
+    ["He's the only president elected to more than two terms", "Franklin D. Roosevelt", ["FDR", "Franklin Roosevelt", "Franklin Delano Roosevelt", "=Roosevelt"], "He led the country through most of World War II.", ["Theodore Roosevelt", "Woodrow Wilson", "Harry Truman"]],
+    ["The only president to win every electoral vote, he turned down a third term", "George Washington", ["Washington"], "He's on the $1 bill.", ["John Adams", "Thomas Jefferson", "James Madison"]],
+    ["Before becoming the 40th president, he was a Hollywood actor and governor of California", "Ronald Reagan", ["Reagan"], "His nickname was \"the Gipper.\"", ["Richard Nixon", "Gerald Ford", "Jimmy Carter"]],
+    ["The teddy bear is named for this president, who refused to shoot a tied-up bear on a 1902 hunt", "Theodore Roosevelt", ["Teddy Roosevelt", "TR", "Teddy", "=Roosevelt"], "He led the Rough Riders in the Spanish-American War.", ["William McKinley", "William Howard Taft", "Grover Cleveland"]],
+    ["This 9th president died just 31 days after taking office in 1841", "William Henry Harrison", ["Harrison", "William Harrison"], "His grandson Benjamin also became president.", ["John Tyler", "Zachary Taylor", "James K. Polk"]],
+  ]},
+  { k: "med", n: "Medieval Times", c: [
+    ["In 1066 William the Conqueror won this battle, beginning the Norman conquest of England", "Battle of Hastings", ["Hastings"], "It's named for a town on England's south coast.", ["Battle of Agincourt", "Battle of Bosworth Field", "Battle of Stamford Bridge"]],
+    ["This pandemic killed roughly a third of Europe's population in the mid-1300s", "Black Death", ["bubonic plague", "plague", "black plague"], "Its name includes a color.", ["Spanish flu", "Smallpox", "Cholera"]],
+    ["This French teenager helped lift the siege of Orléans in 1429 and was burned at the stake two years later", "Joan of Arc", ["Jeanne d'Arc", "Saint Joan", "St. Joan"], "She was declared a saint in 1920.", ["Eleanor of Aquitaine", "Catherine de' Medici", "Marie de France"]],
+    ["In 1095 Pope Urban II called for the first of these military expeditions to the Holy Land", "Crusades", ["crusade", "First Crusade"], "The name comes from the Latin for \"cross.\"", ["Reconquista", "Hundred Years' War", "Inquisition"]],
+    ["On Christmas Day in 800, Pope Leo III crowned this Frankish king \"Emperor of the Romans\"", "Charlemagne", ["Charles the Great", "Carolus Magnus"], "His name means \"Charles the Great.\"", ["Clovis I", "Otto I", "Pepin the Short"]],
+  ]},
+  { k: "ww2", n: "World War II", c: [
+    ["Japan's surprise attack on this Hawaiian naval base on December 7, 1941, brought the U.S. into the war", "Pearl Harbor", ["Pearl"], "It's on Oahu, near Honolulu.", ["Midway", "Guam", "Wake Island"]],
+    ["June 6, 1944, when Allied troops landed in Normandy, is best known by this name", "D-Day", ["D Day", "dday"], "It was the landing day of Operation Overlord.", ["V-E Day", "V-J Day", "Bastille Day"]],
+    ["This British prime minister offered \"blood, toil, tears and sweat\" in 1940", "Winston Churchill", ["Churchill"], "He was famous for cigars and the V-for-victory sign.", ["Neville Chamberlain", "Clement Attlee", "Anthony Eden"]],
+    ["This 1942–43 battle in a city on the Volga River was a turning point on the Eastern Front", "Battle of Stalingrad", ["Stalingrad"], "The city is now called Volgograd.", ["Battle of Kursk", "Siege of Leningrad", "Battle of Moscow"]],
+    ["The secret U.S. program to build the atomic bomb was code-named for this New York borough", "Manhattan Project", ["Manhattan"], "It's the borough with Times Square.", ["Brooklyn Project", "Trinity Project", "Operation Paperclip"]],
+  ]},
+  { k: "cw", n: "The Civil War", c: [
+    ["The war began in April 1861 when Confederates fired on this fort in Charleston Harbor", "Fort Sumter", ["Sumter"], "It's named for Revolutionary War general Thomas ___.", ["Fort McHenry", "Fort Pickens", "Fort Monroe"]],
+    ["Lincoln gave this speech of about 270 words at a Pennsylvania cemetery in November 1863", "Gettysburg Address", ["Gettysburg"], "It opens \"Four score and seven years ago.\"", ["Emancipation Proclamation", "Second Inaugural Address", "Cooper Union Address"]],
+    ["Robert E. Lee surrendered to Ulysses S. Grant at Appomattox Court House in this state", "Virginia", [], "It's just south of Washington, D.C.", ["North Carolina", "Maryland", "Pennsylvania"]],
+    ["Harriet Tubman scouted and spied for the Union, but she's best known as a \"conductor\" on this", "Underground Railroad", ["the underground railroad"], "It wasn't underground, and it wasn't a railroad.", ["Freedom Trail", "Oregon Trail", "Pony Express"]],
+    ["In 1864 this Union general led his destructive \"March to the Sea\" from Atlanta to Savannah", "William Tecumseh Sherman", ["Sherman", "William Sherman", "General Sherman"], "A World War II tank was named after him.", ["George McClellan", "George Meade", "Philip Sheridan"]],
+  ]},
+  { k: "exp", n: "Explorers", c: [
+    ["In 1492 he sailed with the Niña, the Pinta and the Santa María", "Christopher Columbus", ["Columbus", "Cristoforo Colombo", "Cristobal Colon"], "A U.S. holiday in October is named for him.", ["Amerigo Vespucci", "John Cabot", "Vasco da Gama"]],
+    ["This Venetian merchant described his years at the court of Kublai Khan", "Marco Polo", ["Polo"], "It's also the name of a swimming-pool game.", ["Ibn Battuta", "Zheng He", "Niccolò Machiavelli"]],
+    ["His expedition made the first trip around the globe, finishing in 1522, though he was killed in the Philippines", "Ferdinand Magellan", ["Magellan"], "A strait near South America's tip is named for him.", ["Francis Drake", "Juan Sebastián Elcano", "Vasco Núñez de Balboa"]],
+    ["In 1911 this Norwegian beat Robert Falcon Scott to the South Pole", "Roald Amundsen", ["Amundsen"], "He was also first to sail the Northwest Passage.", ["Ernest Shackleton", "Fridtjof Nansen", "Robert Peary"]],
+    ["Lewis and Clark relied on this Shoshone woman as an interpreter", "Sacagawea", ["Sacajawea", "Sakakawea"], "She appears on a gold-colored U.S. dollar coin.", ["Pocahontas", "Nancy Ward", "Sarah Winnemucca"]],
+  ]},
+  { k: "usg", n: "U.S. Geography", c: [
+    ["It's the only U.S. state made up entirely of islands", "Hawaii", ["Hawai'i"], "Its capital is Honolulu.", ["Alaska", "Rhode Island", "Florida"]],
+    ["Usually ranked the longest river in the U.S., it starts in Montana and joins the Mississippi near St. Louis", "Missouri River", ["Missouri"], "It shares its name with a state.", ["Mississippi River", "Colorado River", "Yellowstone River"]],
+    ["Death Valley, the lowest point in North America, is in this state", "California", [], "Its capital is Sacramento.", ["Nevada", "Arizona", "Utah"]],
+    ["Superior and Huron are two of these five lakes, which hold about a fifth of the world's fresh surface water", "Great Lakes", [], "Michigan, Erie and Ontario are the other three.", ["Finger Lakes", "Boundary Waters", "Lake District"]],
+    ["Mount Whitney, the highest peak in the lower 48 states, is in this mountain range", "Sierra Nevada", ["Sierra Nevadas", "Sierras", "the Sierra", "High Sierra"], "Its name is Spanish for \"snowy mountain range.\"", ["Rocky Mountains", "Cascade Range", "Coast Mountains"]],
+  ]},
+  { k: "geo", n: "World Geography", c: [
+    ["The world's largest hot desert, it covers much of North Africa", "Sahara", ["Sahara Desert"], "Its name comes from the Arabic word for \"desert.\"", ["Gobi", "Kalahari", "Arabian Desert"]],
+    ["This mountain on the Nepal–China border is the highest on Earth", "Mount Everest", ["Everest", "Chomolungma", "Sagarmatha"], "It's named for a British surveyor, George ___.", ["K2", "Kangchenjunga", "Lhotse"]],
+    ["This South American river carries more water than any other river in the world", "Amazon", ["Amazon River"], "An online retailer shares its name.", ["Orinoco", "Paraná", "Nile"]],
+    ["The Strait of Gibraltar separates Spain from this African country", "Morocco", [], "Its capital is Rabat.", ["Algeria", "Tunisia", "Egypt"]],
+    ["Lake Baikal, the world's deepest lake, is in this vast region of Russia", "Siberia", [], "It's the huge Asian part of Russia.", ["The Caucasus", "Karelia", "Tatarstan"]],
+  ]},
+  { k: "inv", n: "Inventions", c: [
+    ["In the 1400s Johannes Gutenberg's movable-type version of this machine transformed Europe", "Printing press", ["press", "printing", "printing machine"], "It puts ink on paper.", ["Telegraph", "Steam engine", "Typewriter"]],
+    ["In 1903 these brothers made the first powered, controlled airplane flights at Kitty Hawk", "Wright brothers", ["Wrights", "Wright", "Orville and Wilbur Wright", "Orville and Wilbur"], "Their first names were Orville and Wilbur.", ["Montgolfier brothers", "Lumière brothers", "Dodge brothers"]],
+    ["In 1928 Alexander Fleming discovered this antibiotic in a moldy petri dish", "Penicillin", [], "It comes from Penicillium mold.", ["Insulin", "Aspirin", "Streptomycin"]],
+    ["Thomas Edison's lab in this New Jersey town earned him the nickname \"the Wizard of\" it", "Menlo Park", [], "A Silicon Valley city shares the name.", ["West Orange", "Newark", "Princeton"]],
+    ["This Serbian-American inventor's alternating-current system beat Edison's direct current in the \"War of the Currents\"", "Nikola Tesla", ["Tesla"], "An electric-car company is named after him.", ["George Westinghouse", "Guglielmo Marconi", "Michael Faraday"]],
+  ]},
+  { k: "space", n: "Space", c: [
+    ["On July 20, 1969, he became the first person to walk on the Moon", "Neil Armstrong", ["Armstrong"], "Buzz Aldrin followed him down the ladder.", ["Buzz Aldrin", "Yuri Gagarin", "John Glenn"]],
+    ["The largest planet in our solar system, it has a storm called the Great Red Spot", "Jupiter", [], "It's named for the king of the Roman gods.", ["Saturn", "Neptune", "Uranus"]],
+    ["In 1961 this Soviet cosmonaut became the first human in space", "Yuri Gagarin", ["Gagarin"], "His spacecraft was Vostok 1.", ["Alexei Leonov", "Valentina Tereshkova", "Sergei Korolev"]],
+    ["Launched in 1990, this space telescope is named for the American astronomer who showed that distant galaxies are moving away from us", "Hubble", ["Hubble Space Telescope", "Edwin Hubble"], "The James Webb telescope is its successor.", ["Kepler", "Spitzer", "Chandra"]],
+    ["About 4.2 light-years away, this is the closest star to the Sun", "Proxima Centauri", ["Proxima", "Alpha Centauri C"], "Its name is Latin for \"nearest.\"", ["Sirius", "Barnard's Star", "Betelgeuse"]],
+  ]},
+  { k: "shak", n: "Shakespeare", c: [
+    ["\"To be, or not to be\" is spoken by this Prince of Denmark", "Hamlet", [], "His father's ghost asks him for revenge.", ["Macbeth", "Othello", "King Lear"]],
+    ["This play's title couple are \"star-cross'd lovers\" in Verona", "Romeo and Juliet", ["Romeo & Juliet"], "Their families are the Montagues and the Capulets.", ["Antony and Cleopatra", "Troilus and Cressida", "Much Ado About Nothing"]],
+    ["Three witches predict that this Scottish nobleman will be king", "Macbeth", [], "Actors call his play \"the Scottish play\" to avoid bad luck.", ["Banquo", "Duncan", "Macduff"]],
+    ["Built in 1599 by Shakespeare's acting company, this London theater burned down in 1613", "The Globe", ["Globe Theatre", "Globe Theater", "Globe"], "Its name means the whole world.", ["The Rose", "The Swan", "Drury Lane"]],
+    ["This comedy features the fairy king Oberon and a weaver named Bottom", "A Midsummer Night's Dream", ["Midsummer Night's Dream", "Midsummer"], "It's set partly in a forest near Athens.", ["The Tempest", "Twelfth Night", "As You Like It"]],
+  ]},
+  { k: "women", n: "Women in History", c: [
+    ["In 1955 she refused to give up her bus seat in Montgomery, Alabama", "Rosa Parks", ["Parks"], "She's called \"the mother of the civil rights movement.\"", ["Coretta Scott King", "Harriet Tubman", "Ruby Bridges"]],
+    ["Known as \"the Lady with the Lamp,\" this English nurse reformed hospital care during the Crimean War", "Florence Nightingale", ["Nightingale"], "Her last name is a songbird.", ["Clara Barton", "Mary Seacole", "Edith Cavell"]],
+    ["This queen ruled England for 44 years beginning in 1558, an era now named for her", "Elizabeth I", ["Elizabeth", "Queen Elizabeth", "Elizabeth the First", "Queen Elizabeth I"], "She was the daughter of Henry VIII and Anne Boleyn.", ["Mary I", "Victoria", "Anne"]],
+    ["In 1932 she became the first woman to fly solo across the Atlantic", "Amelia Earhart", ["Earhart"], "She disappeared over the Pacific in 1937.", ["Bessie Coleman", "Harriet Quimby", "Sally Ride"]],
+    ["The last active ruler of Egypt's Ptolemaic kingdom, she had children with two of Rome's most powerful men", "Cleopatra", ["Cleopatra VII"], "She reportedly died from the bite of an asp.", ["Nefertiti", "Hatshepsut", "Arsinoe"]],
+  ]},
+  { k: "rev", n: "Revolutions", c: [
+    ["The French Revolution began in 1789 with the storming of this Paris prison", "Bastille", ["the Bastille"], "France's July 14 national holiday is named for it.", ["Versailles", "The Louvre", "Notre-Dame"]],
+    ["This 1917 uprising brought Vladimir Lenin and the Bolsheviks to power", "Russian Revolution", ["October Revolution", "Bolshevik Revolution"], "It took place in Petrograd, today's St. Petersburg.", ["Chinese Revolution", "Cuban Revolution", "Hungarian Revolution"]],
+    ["In 1804 this Caribbean nation became the first to win independence through a successful slave revolt", "Haiti", [], "It shares the island of Hispaniola with the Dominican Republic.", ["Jamaica", "Cuba", "Barbados"]],
+    ["Called \"the Liberator,\" he led independence fights in Venezuela, Colombia, Ecuador, Peru and a country named for him", "Simón Bolívar", ["Bolivar", "Simon Bolivar"], "He was born in Caracas.", ["José de San Martín", "Bernardo O'Higgins", "Francisco de Miranda"]],
+    ["England's nearly bloodless 1688 overthrow of King James II is known by this name", "Glorious Revolution", [], "Its first word means \"magnificent.\"", ["English Civil War", "The Restoration", "Velvet Revolution"]],
+  ]},
+  { k: "ani", n: "Animals", c: [
+    ["The largest animal known to have ever lived, it can grow to about 100 feet long", "Blue whale", [], "It lives in the ocean and eats tiny krill.", ["Sperm whale", "Whale shark", "Fin whale"]],
+    ["A group of these black birds is called a murder", "Crows", ["crow"], "They're known for being very clever.", ["Ravens", "Owls", "Geese"]],
+    ["It's the only mammal capable of true, sustained flight", "Bat", ["bats"], "Most species navigate by echolocation.", ["Colugo", "Lemur", "Shrew"]],
+    ["The platypus and the echidnas are the only mammals that do this", "Lay eggs", ["laying eggs", "egg laying", "eggs", "lays eggs"], "Birds and reptiles do it too.", ["Hibernate", "Echolocate", "Shed their skin"]],
+    ["Native only to Madagascar, these primates include the ring-tailed and the aye-aye", "Lemurs", ["lemur"], "Their name comes from the Latin for spirits of the dead.", ["Lorises", "Tarsiers", "Marmosets"]],
+  ]},
+  { k: "food", n: "Food", c: [
+    ["This Italian city near Mount Vesuvius is considered the birthplace of modern pizza", "Naples", ["Napoli"], "It's in southern Italy, on a bay of the same name.", ["Rome", "Milan", "Florence"]],
+    ["Guacamole is made mainly from this fruit", "Avocado", ["avocados"], "It has a big pit and green flesh.", ["Lime", "Tomatillo", "Cucumber"]],
+    ["Saffron, the world's most expensive spice by weight, comes from this flower", "Crocus", ["saffron crocus"], "It's purple and blooms in the fall.", ["Marigold", "Tulip", "Lavender"]],
+    ["This Japanese dish's name refers to the vinegared rice, not the raw fish", "Sushi", [], "Raw fish served without rice has a different name.", ["Sashimi", "Tempura", "Onigiri"]],
+    ["This beef dish in a sour-cream sauce is named for a family of Russian nobles", "Beef Stroganoff", ["Stroganoff"], "It's often served over egg noodles.", ["Beef Wellington", "Chicken Kiev", "Borscht"]],
+  ]},
+  { k: "lang", n: "Languages", c: [
+    ["It's the official language of Brazil", "Portuguese", [], "It's also spoken in Lisbon.", ["Spanish", "French", "Italian"]],
+    ["With the most native speakers in the world, it's the basis of standard Chinese", "Mandarin", ["Mandarin Chinese", "Chinese", "Putonghua"], "Its name in English comes from a word for Chinese officials.", ["Cantonese", "Hindi", "Spanish"]],
+    ["The Rosetta Stone helped scholars decode this ancient Egyptian writing system", "Hieroglyphs", ["hieroglyphics", "hieroglyphic", "hieroglyph"], "It uses pictures and symbols.", ["Cuneiform", "Linear B", "Sanskrit"]],
+    ["Spoken in parts of Spain and France, this language isn't related to any other living language", "Basque", ["Euskara"], "Its home region includes the city of Bilbao.", ["Catalan", "Galician", "Occitan"]],
+    ["This Bantu language, official in Kenya and Tanzania, gave English the word \"safari\"", "Swahili", ["Kiswahili"], "Its speakers call it Kiswahili.", ["Zulu", "Amharic", "Yoruba"]],
+  ]},
+  { k: "isl", n: "Islands", c: [
+    ["The world's largest island, it's an autonomous territory of Denmark", "Greenland", [], "Despite its name, it's mostly covered in ice.", ["Iceland", "New Guinea", "Baffin Island"]],
+    ["Napoleon was born on this French island in the Mediterranean", "Corsica", ["Corse"], "It sits just north of Sardinia.", ["Sardinia", "Sicily", "Elba"]],
+    ["Home to giant tortoises and marine iguanas, these Pacific islands belong to Ecuador", "Galápagos Islands", ["Galapagos"], "A famous naturalist studied their finches in 1835.", ["Falkland Islands", "Easter Island", "Canary Islands"]],
+    ["Hundreds of giant stone statues called moai stand on this remote Chilean island", "Easter Island", ["Rapa Nui", "Isla de Pascua"], "Europeans named it for the holiday when they first arrived in 1722.", ["Pitcairn Island", "Tahiti", "Robinson Crusoe Island"]],
+    ["Separated from mainland Australia by the Bass Strait, this island state is named for a Dutch explorer", "Tasmania", [], "It's home to a carnivorous marsupial called a \"devil.\"", ["New Caledonia", "Kangaroo Island", "Norfolk Island"]],
+  ]},
+);
+
+FINALS.push(
+  ["U.S. Capitals", "It's the only U.S. state capital whose name is three words long", "Salt Lake City", ["SLC"], "It hosted the 2002 Winter Olympics.", ["Oklahoma City", "Carson City", "Jefferson City"]],
+  ["Historic Documents", "This 1863 order declared freedom for enslaved people in areas in rebellion against the Union", "Emancipation Proclamation", [], "Lincoln issued it during the Civil War.", ["Thirteenth Amendment", "Gettysburg Address", "Missouri Compromise"]],
+  ["Ancient Wonders", "It's the only one of the Seven Wonders of the Ancient World still largely standing", "Great Pyramid of Giza", ["Great Pyramid", "Pyramid of Giza", "pyramids", "pyramids of Giza", "Giza pyramid"], "It was built for the pharaoh Khufu.", ["Colossus of Rhodes", "Hanging Gardens of Babylon", "Lighthouse of Alexandria"]],
+  ["Scientists", "His 1905 \"miracle year\" papers included the special theory of relativity", "Albert Einstein", ["Einstein"], "He's known for E = mc².", ["Max Planck", "Niels Bohr", "Isaac Newton"]],
+  ["World Leaders", "Freed in 1990 after 27 years in prison, he became South Africa's first Black president in 1994", "Nelson Mandela", ["Mandela"], "His clan name was Madiba.", ["Desmond Tutu", "F.W. de Klerk", "Thabo Mbeki"]],
+  ["Literature", "Mark Twain's 1884 novel follows this boy rafting down the Mississippi with Jim", "Huckleberry Finn", ["Huck Finn", "Huck", "Adventures of Huckleberry Finn"], "His friend is Tom Sawyer.", ["Tom Sawyer", "Pip", "David Copperfield"]],
+  ["Music", "This band recorded the 1967 album \"Sgt. Pepper's Lonely Hearts Club Band\" at Abbey Road Studios", "The Beatles", ["Beatles"], "They came from Liverpool.", ["The Rolling Stones", "The Who", "The Kinks"]],
+  ["Geography", "It's the only country with coastline on both the Atlantic and Indian oceans", "South Africa", [], "Its capitals include Pretoria and Cape Town.", ["Namibia", "Mozambique", "Madagascar"]],
+  ["Empires", "Founded by Genghis Khan, it became the largest contiguous land empire in history", "Mongol Empire", ["Mongols", "Mongolian Empire", "Mongolia"], "Its capital for a time was Karakorum.", ["Ottoman Empire", "Persian Empire", "Roman Empire"]],
+  ["Science", "Dmitri Mendeleev published an early version of this chart in 1869", "Periodic table", ["periodic table of elements", "periodic table of the elements"], "Chemistry classrooms usually hang it on the wall.", ["Hertzsprung-Russell diagram", "Punnett square", "Mohs scale"]],
+);
+
+// ---------- Batch 3 (Nov 2026): show-style categories, two-step clues ----------
+CATS.push(
+  { k: "ba", n: "Before & After", c: [
+    ["Roman dictator stabbed on the Ides of March + a romaine dish with croutons and Parmesan", "Julius Caesar salad", ["Julius Caesar's salad"], "The salad and the dictator share a name.", ["Mark Antony salad", "Brutus salad", "Augustus salad"]],
+    ["The 16th president + the capital of Nebraska", "Abraham Lincoln, Nebraska", ["Abraham Lincoln Nebraska"], "The president's last name is also the city's name.", ["Abraham Lincoln Logs", "Honest Abe Omaha", "Abraham Lincoln Memorial"]],
+    ["A Ming-era fortification + dining room furniture for showing off your dishes", "Great Wall of China cabinet", ["Great Wall of China cabinet"], "The furniture is named for fine porcelain.", ["Great Wall Street", "Forbidden City hutch", "Great Wall of Chinaware"]],
+    ["Moscow's plaza beside the Kremlin + a hoedown led by a caller", "Red Square dance", ["Red Square dancing"], "The plaza's name ends with a word for a shape.", ["Red Square deal", "Kremlin line dance", "Gorky Park dance"]],
+    ["French teen martyr burned in 1431 + the Paris monument at the head of the Champs-Élysées", "Joan of Arc de Triomphe", ["Joan of Arc de Triumph"], "The overlapping word is \"Arc.\"", ["Joan of Arc of the Covenant", "Marie Antoinette de Triomphe", "Joan of Notre-Dame"]],
+  ]},
+  { k: "init", n: "Initial Reactions", c: [
+    ["Founded in 1945 with 51 member countries, this world body is headquartered in New York City", "UN", ["United Nations", "U.N."], "Its General Assembly meets every September.", ["EU", "WHO", "NATO"]],
+    ["This alliance formed in 1949, and its Article 5 says an attack on one member is an attack on all", "NATO", ["North Atlantic Treaty Organization"], "The A stands for Atlantic.", ["SEATO", "OAS", "UN"]],
+    ["Created in 1958 in response to Sputnik, this U.S. agency later ran the Apollo program", "NASA", ["National Aeronautics and Space Administration"], "Its headquarters are in Washington, D.C., and its best-known center is in Houston.", ["NOAA", "DARPA", "NSF"]],
+    ["J. Edgar Hoover led this agency and its forerunner for nearly 48 years", "FBI", ["Federal Bureau of Investigation"], "Its agents are nicknamed G-men.", ["CIA", "ATF", "DEA"]],
+    ["Founded at a 1960 conference in Baghdad, this group coordinates oil policy among its member countries", "OPEC", ["Organization of the Petroleum Exporting Countries"], "The P stands for Petroleum.", ["OECD", "ASEAN", "IMF"]],
+  ]},
+  { k: "stn", n: "State Your Name", c: [
+    ["This state was named for England's \"Virgin Queen\"", "Virginia", ["West Virginia"], "Its capital is Richmond.", ["Maryland", "Georgia", "Delaware"]],
+    ["It's the only state named for a U.S. president", "Washington", ["Washington State"], "Its largest city is Seattle.", ["Lincoln", "Jefferson", "Madison"]],
+    ["These two states are \"North\" and \"South\" versions of a name honoring King Charles I", "Carolinas", ["Carolina", "North and South Carolina", "the Carolinas"], "\"Carolus\" is Latin for Charles.", ["Dakotas", "Virginias", "Georgias"]],
+    ["This state's name honors the father of its Quaker founder, plus a Latin word for woods", "Pennsylvania", [], "The founder was William Penn.", ["Delaware", "New Jersey", "Maryland"]],
+    ["Named for King George II, it was the last of the 13 original colonies to be founded", "Georgia", [], "Its capital is Atlanta.", ["South Carolina", "New Hampshire", "Maryland"]],
+  ]},
+  { k: "eponym", n: "Name That Word", c: [
+    ["An 18th-century earl supposedly asked for meat between bread so he wouldn't leave the gambling table", "Sandwich", ["sandwiches"], "The earl's title came from a town in Kent.", ["Burger", "Hoagie", "Panini"]],
+    ["French doctor Joseph-Ignace ___ proposed this execution device but didn't invent it", "Guillotine", [], "It was used heavily during the Reign of Terror.", ["Gallows", "Garrote", "Scaffold"]],
+    ["This word for extreme, blind patriotism comes from a possibly legendary French soldier, Nicolas ___", "Chauvinism", ["chauvinist", "chauvin"], "Today it's often paired with \"male.\"", ["Jingoism", "Nationalism", "Fanaticism"]],
+    ["This word for an independent-minded loner comes from a Texas rancher who didn't brand his calves", "Maverick", ["mavericks"], "It's also a Top Gun pilot's call sign.", ["Rogue", "Renegade", "Outlier"]],
+    ["This word for rigging voting districts combines a Massachusetts governor's name with a lizard-like creature", "Gerrymander", ["gerrymandering"], "The governor was Elbridge Gerry.", ["Filibuster", "Logrolling", "Pork barrel"]],
+  ]},
+  { k: "fict", n: "Places That Aren't There", c: [
+    ["Dorothy follows the yellow brick road to this city", "Emerald City", ["Oz", "Land of Oz"], "It's named for a green gemstone.", ["Munchkinland", "Wonderland", "Neverland"]],
+    ["Gulliver finds himself a giant among tiny people in this land", "Lilliput", [], "It gave English a word for \"very small.\"", ["Brobdingnag", "Laputa", "Erewhon"]],
+    ["In Tolkien's Middle-earth, Bilbo and Frodo Baggins live in this region", "The Shire", ["Shire", "Hobbiton"], "It's home to the hobbits.", ["Mordor", "Rivendell", "Gondor"]],
+    ["Plato described this island civilization that sank into the sea in a single day and night", "Atlantis", [], "An ocean shares the first part of its name.", ["Lemuria", "Avalon", "El Dorado"]],
+    ["Many of William Faulkner's novels are set in this fictional Mississippi county", "Yoknapatawpha County", ["Yoknapatawpha"], "Its name comes from a Chickasaw word and starts with \"Yok.\"", ["Maycomb County", "Grover's Corners", "Winesburg"]],
+  ]},
+  { k: "num", n: "By the Numbers", c: [
+    ["Number of stripes on the U.S. flag", "13", ["thirteen"], "One for each original colony.", ["12", "50", "15"]],
+    ["Number of amendments in the Bill of Rights", "10", ["ten"], "It's the same as the number of commandments.", ["12", "5", "27"]],
+    ["Number of years in one U.S. Senate term", "6", ["six"], "It's three times a House term.", ["4", "2", "8"]],
+    ["Number of U.S. Supreme Court justices since 1869", "9", ["nine"], "It's an odd number, so there are no ties.", ["7", "11", "12"]],
+    ["The Hundred Years' War actually lasted this many years, from 1337 to 1453", "116", ["one hundred sixteen", "one hundred and sixteen"], "Subtract 1337 from 1453.", ["100", "99", "106"]],
+  ]},
+  { k: "roy", n: "Royal Pains", c: [
+    ["This English king had six wives", "Henry VIII", ["Henry the Eighth", "Henry 8", "King Henry VIII"], "He broke with the Pope to annul his first marriage.", ["Henry VII", "Edward VI", "Richard III"]],
+    ["Executed in 1793, this French queen probably never said \"Let them eat cake\"", "Marie Antoinette", ["Antoinette"], "She was born an Austrian archduchess.", ["Catherine de' Medici", "Josephine", "Eleanor of Aquitaine"]],
+    ["Russia's last tsar, he was killed with his family in 1918", "Nicholas II", ["Nicholas the Second", "Tsar Nicholas II", "Czar Nicholas II"], "His wife was Alexandra, and his son was Alexei.", ["Alexander III", "Nicholas I", "Peter the Great"]],
+    ["The longest-reigning British monarch, she died in 2022 after more than 70 years on the throne", "Elizabeth II", ["Queen Elizabeth II", "Elizabeth the Second", "Queen Elizabeth the Second"], "Her son became King Charles III.", ["Victoria", "Elizabeth I", "Mary II"]],
+    ["Her nine-day reign in 1553 makes her the shortest-reigning monarch in English history", "Lady Jane Grey", ["Jane Grey", "Lady Jane Gray", "Jane Gray"], "She was later beheaded in the Tower of London.", ["Anne Boleyn", "Mary I", "Catherine Howard"]],
+  ]},
+  { k: "rhyme", n: "Rhyme Time", c: [
+    ["A pudgy feline", "Fat cat", [], "Both words rhyme with \"hat.\"", ["Big pig", "Stout trout", "Plump rump"]],
+    ["An unhappy father", "Sad dad", [], "Both words rhyme with \"glad.\"", ["Blue Lou", "Glum chum", "Down clown"]],
+    ["A distant point of light in the night sky", "Far star", ["far off star"], "Both words rhyme with \"car.\"", ["Night light", "Space race", "Moon tune"]],
+    ["Where a small rodent lives", "Mouse house", [], "Both words rhyme with \"blouse.\"", ["Rat flat", "Vole hole", "Shrew pew"]],
+    ["An Athenian nerd", "Greek geek", [], "Both words rhyme with \"week.\"", ["Sparta smarty", "Delphi selfie", "Plato potato"]],
+  ]},
+  { k: "quote", n: "Said It Best", c: [
+    ["In his 1961 inaugural, he said \"Ask not what your country can do for you\"", "John F. Kennedy", ["JFK", "Kennedy", "John Kennedy"], "He was the 35th president.", ["Dwight D. Eisenhower", "Lyndon B. Johnson", "Richard Nixon"]],
+    ["He told a 1963 crowd at the Lincoln Memorial, \"I have a dream\"", "Martin Luther King Jr.", ["MLK", "Martin Luther King", "Dr. King", "King"], "A federal holiday in January honors him.", ["Malcolm X", "John Lewis", "Medgar Evers"]],
+    ["In 1775 he urged Virginia's leaders, \"Give me liberty, or give me death!\"", "Patrick Henry", ["Henry"], "His first name is Patrick.", ["Samuel Adams", "Thomas Paine", "John Hancock"]],
+    ["This French philosopher reasoned, \"I think, therefore I am\"", "René Descartes", ["Descartes", "Rene Descartes"], "He also gave his name to Cartesian coordinates.", ["Voltaire", "Blaise Pascal", "Jean-Jacques Rousseau"]],
+    ["\"And yet it moves,\" probably never really said, is credited to this astronomer after the Church forced him to recant", "Galileo", ["Galileo Galilei", "Galilei"], "He built early telescopes and saw Jupiter's moons.", ["Copernicus", "Johannes Kepler", "Tycho Brahe"]],
+  ]},
+  { k: "chief", n: "Hail to the Chiefs", c: [
+    ["The face on the $20 bill, he was the first Democrat elected president", "Andrew Jackson", ["Jackson", "!Andrew Johnson", "!Johnson"], "His nickname was \"Old Hickory.\"", ["Martin Van Buren", "James Monroe", "Andrew Johnson"]],
+    ["He's the only person to serve as both president and chief justice", "William Howard Taft", ["Taft", "William Taft"], "He was the 27th president.", ["John Marshall", "Earl Warren", "Woodrow Wilson"]],
+    ["Before Donald Trump, he was the only president to serve two non-consecutive terms", "Grover Cleveland", ["Cleveland"], "An Ohio city shares his last name.", ["Benjamin Harrison", "Chester A. Arthur", "Rutherford B. Hayes"]],
+    ["This 3rd president wrote his own epitaph and left out that he'd been president", "Thomas Jefferson", ["Jefferson"], "He wrote the Declaration of Independence.", ["John Adams", "James Madison", "James Monroe"]],
+    ["Nicknamed \"Old Rough and Ready,\" this general died just 16 months into his presidency in 1850", "Zachary Taylor", ["Taylor"], "He was a hero of the Mexican-American War.", ["Millard Fillmore", "Franklin Pierce", "Winfield Scott"]],
+  ]},
+  { k: "elem", n: "Element-ary", c: [
+    ["Its chemical symbol, Au, comes from the Latin aurum", "Gold", [], "Olympic champions win it.", ["Silver", "Copper", "Platinum"]],
+    ["Its chemical symbol, Fe, comes from the Latin ferrum", "Iron", [], "Steel is mostly made of it.", ["Lead", "Tin", "Zinc"]],
+    ["Its symbol, Pb, comes from the Latin plumbum, which also gave us the word \"plumber\"", "Lead", [], "Old water pipes were made from it.", ["Tin", "Mercury", "Zinc"]],
+    ["Element 93 is named for the planet just beyond Uranus", "Neptunium", [], "The planet is named for the Roman sea god.", ["Plutonium", "Uranium", "Americium"]],
+    ["Its symbol, W, comes from its German name, wolfram", "Tungsten", [], "It was long used in light-bulb filaments.", ["Wolframite", "Titanium", "Vanadium"]],
+  ]},
+  { k: "lost", n: "Lost & Found", c: [
+    ["In the 1870s Heinrich Schliemann claimed to have found the city of Homer's Iliad in this place in Turkey", "Troy", ["Ilium", "Hisarlik"], "It's famous for a wooden horse.", ["Sparta", "Mycenae", "Ephesus"]],
+    ["Hiram Bingham brought this Inca citadel high in Peru's Andes to world attention in 1911", "Machu Picchu", [], "Its name means \"old peak.\"", ["Cusco", "Chan Chan", "Tiwanaku"]],
+    ["Carved into rose-red cliffs, this city in Jordan was the capital of the Nabataeans", "Petra", [], "Its name is Greek for \"rock.\"", ["Palmyra", "Jerash", "Babylon"]],
+    ["Built in the 1100s, this Cambodian temple complex appears on the country's flag", "Angkor Wat", ["Angkor"], "It's near the city of Siem Reap.", ["Borobudur", "Bagan", "Ayutthaya"]],
+    ["This ancient city in today's Pakistan was one of the largest of the Indus Valley Civilization", "Mohenjo-daro", ["Mohenjo daro", "Mohenjodaro"], "Its name is often translated as \"mound of the dead.\"", ["Harappa", "Ur", "Taxila"]],
+  ]},
+);
+
+FINALS.push(
+  ["World Capitals", "This capital's name comes from Old Danish for \"merchants' harbor\"", "Copenhagen", [], "A Little Mermaid statue sits in its harbor.", ["Stockholm", "Oslo", "Amsterdam"]],
+  ["Colonial America", "The first permanent English settlement in North America was named for this king", "James I", ["King James", "King James I", "James the First"], "The settlement was founded in 1607 in Virginia.", ["Charles I", "Henry VIII", "George III"]],
+  ["Literary Families", "Her mother, Mary Wollstonecraft, wrote a founding feminist text; she wrote \"Frankenstein\"", "Mary Shelley", ["Shelley", "Mary Wollstonecraft Shelley"], "Her husband was the poet Percy.", ["Ada Lovelace", "Jane Austen", "Emily Brontë"]],
+  ["Second Careers", "After describing the laws of motion and gravity, this scientist spent decades running England's Royal Mint", "Isaac Newton", ["Newton"], "Legend says an apple helped his thinking.", ["Robert Hooke", "Edmond Halley", "Robert Boyle"]],
+  ["Rivers", "The Danube flows through more national capitals than any other river; this is the first one it reaches", "Vienna", ["Wien"], "It's famous for waltzes and Sachertorte.", ["Budapest", "Bratislava", "Belgrade"]],
+  ["Treaties", "In 1494 this treaty drew a line dividing newly found lands outside Europe between Spain and Portugal", "Treaty of Tordesillas", ["Tordesillas"], "It's named for a town in Spain.", ["Treaty of Utrecht", "Treaty of Westphalia", "Treaty of Paris"]],
+  ["Architecture", "From the Greek for \"all the gods,\" this Roman temple has the world's largest unreinforced concrete dome", "Pantheon", ["the Pantheon", "!Parthenon"], "It has a round opening at the top called an oculus.", ["Parthenon", "Colosseum", "Hagia Sophia"]],
+  ["Prizes", "Legend says this dynamite inventor endowed famous prizes after reading his own premature obituary", "Alfred Nobel", ["Nobel"], "He was Swedish.", ["Joseph Pulitzer", "Cecil Rhodes", "Andrew Carnegie"]],
+);
+
+// ---------- Pure logic: answer checking, dates, scoring, spaced review ----------
+
+// Turn whatever was typed into a plain, comparable form.
+function norm(s) {
+  s = String(s || "").toLowerCase().replace(/[’‘`]/g, "'");
+  s = s.normalize("NFD").replace(/[̀-ͯ]/g, "");
+  s = s.replace(/&/g, " and ");
+  s = s.replace(/^\s*(what|who|where|when|which)(s|'s|\s+(is|are|was|were))?\s+/, "");
+  s = s.replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim();
+  s = s.replace(/^(the|a|an) /, "");
+  return s;
+}
+
+// Edit distance: how many single-letter changes turn a into b.
+function lev(a, b) {
+  if (a === b) return 0;
+  const m = a.length, n = b.length;
+  if (!m) return n;
+  if (!n) return m;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const cur = [i];
+    for (let j = 1; j <= n; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return prev[n];
+}
+
+// How many typos to forgive, based on answer length.
+function tolerance(len) {
+  return len <= 4 ? 0 : len <= 7 ? 1 : len <= 12 ? 2 : 3;
+}
+
+const NUMERAL = /^(\d+|(?=[ivxlc])c{0,3}(xc|xl|l?x{0,3})(ix|iv|v?i{0,3}))$/;
+function numerals(s, skipI) { return s.split(" ").filter(w => NUMERAL.test(w) && !(skipI && w === "i")).join(" "); }
+
+function isMatch(input, clue) {
+  const n = norm(input);
+  if (!n) return false;
+  // An alternate starting with "=" only counts as an exact match ("Roosevelt" alone, but not "Theodore Roosevelt" for FDR)
+  // An alternate starting with "!" is a near-miss that must be marked wrong (Parthenon is not the Pantheon)
+  const raw = [clue.a].concat(clue.alt || []);
+  // An exact match to the answer or an accepted alternate always counts, before any near-miss check
+  const flat = s => norm(s).replace(/ /g, "");
+  if (raw.some(x => x[0] !== "!" && flat(x[0] === "=" ? x.slice(1) : x) === n.replace(/ /g, ""))) return true;
+  if (raw.some(x => x[0] === "!" && lev(norm(x.slice(1)).replace(/ /g, ""), n.replace(/ /g, "")) <= 1)) return false;
+  if (raw.some(x => x[0] === "=" && norm(x.slice(1)) === n)) return true;
+  const cands = raw.filter(x => x[0] !== "=" && x[0] !== "!").map(norm).filter(Boolean);
+  for (const c of cands) {
+    const cn = numerals(c, false);
+    if (cn ? numerals(n, false) !== cn : numerals(n, true) !== "") continue;
+    if (n === c) return true;
+    const a = n.replace(/ /g, ""), b = c.replace(/ /g, "");
+    if (a === b) return true;
+    if (lev(a, b) <= tolerance(b.length)) return true;
+    // "charles darwin" when "darwin" is accepted, "the alaska purchase" for "alaska"
+    if ((b.length >= 4 || /^\d+$/.test(c)) && (" " + n + " ").includes(" " + c + " ")) return true;
+  }
+  return false;
+}
+
+// Small seeded random number generator, so "today's clue" is the same everywhere.
+function rng(seed) {
+  return function () {
+    seed |= 0; seed = (seed + 0x6D2B79F5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function shuffle(arr, rand) {
+  const a = arr.slice();
+  rand = rand || Math.random;
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function pad(n) { return String(n).padStart(2, "0"); }
+function dateStr(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+function todayStr() { return dateStr(new Date()); }
+function dayNum(s) { const [y, m, d] = s.split("-").map(Number); return Math.floor(Date.UTC(y, m - 1, d) / 86400000); }
+function addDays(s, k) { const [y, m, d] = s.split("-").map(Number); return dateStr(new Date(y, m - 1, d + k)); }
+
+// Points on the board: full value first try, half with the hint, a quarter on multiple choice.
+const TIER_SHARE = { 1: 1, 2: 0.5, 3: 0.25, 0: 0 };
+function boardPoints(value, tier) { return Math.round(value * TIER_SHARE[tier]); }
+
+// Spaced review: right on the first try pushes a clue further out; anything else brings it back soon.
+const INTERVALS = [1, 2, 4, 7, 15, 30];
+function nextReview(prevBox, tier, today) {
+  let box = tier === 1 ? Math.min((prevBox || 0) + 1, INTERVALS.length - 1) : tier === 2 ? 1 : 0;
+  return { box, due: addDays(today, INTERVALS[box]) };
+}
+
+// Days in a row with a daily clue played, counting back from today (or yesterday if today isn't done yet).
+function streak(daily, today) {
+  let d = daily[today] ? today : addDays(today, -1), n = 0;
+  while (daily[d]) { n++; d = addDays(d, -1); }
+  return n;
+}
+
+
+// ---------- Clue catalog ----------
+// Merge clue batches shipped as separate files (clues-batch4.js)
+if (window.CLUE_BATCH) {
+  CATS.push(...CLUE_BATCH.cats);
+  CLUE_BATCH.more.forEach(([k, list]) => { const c = CATS.find(x => x.k === k); if (c) c.c.push(...list); });
+  FINALS.push(...CLUE_BATCH.finals);
+}
+const CLUES = {};
+const CAT_BY_KEY = {};
+CATS.forEach(cat => {
+  CAT_BY_KEY[cat.k] = cat;
+  cat.ids = cat.c.map((x, i) => {
+    const id = cat.k + (i + 1);
+    CLUES[id] = { id, cat: cat.k, catName: cat.n, v: (i % 5) + 1, q: x[0], a: x[1], alt: x[2], hint: x[3], mc: x[4] };
+    return id;
+  });
+});
+const FINAL_IDS = FINALS.map((f, i) => {
+  const id = "fin" + (i + 1);
+  CLUES[id] = { id, cat: "fin", catName: f[0], v: 5, q: f[1], a: f[2], alt: f[3], hint: f[4], mc: f[5], final: true };
+  return id;
+});
+const DAILY_ORDER = shuffle(Object.keys(CLUES).sort(), rng(20261108));
+function dailyClue(date) { return CLUES[DAILY_ORDER[((dayNum(date) % DAILY_ORDER.length) + DAILY_ORDER.length) % DAILY_ORDER.length]]; }
+
+// ---------- Saved progress ----------
+const LS_KEY = "clueboard.v1";
+function defaultState() { return { v: 1, updatedAt: 0, daily: {}, clues: {}, cats: {}, games: [], best: null, board: null }; }
+function loadLocal() { try { const s = localStorage.getItem(LS_KEY); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+function saveLocal() { try { localStorage.setItem(LS_KEY, JSON.stringify(state)); } catch (e) { } }
+let state = Object.assign(defaultState(), loadLocal() || {});
+let docRef = null, saving = false, pendingSave = false, saveTimer = null, inClue = false;
+let syncStatus = "local";
+
+function commit() {
+  state.updatedAt = Date.now();
+  saveLocal();
+  if (docRef) { clearTimeout(saveTimer); saveTimer = setTimeout(flush, 700); }
+}
+async function flush(retried) {
+  if (!docRef) return;
+  if (saving) { pendingSave = true; return; }
+  saving = true;
+  try {
+    await docRef.set(JSON.parse(JSON.stringify(state)));
+    setSync("synced");
+  } catch (e) {
+    if (e && e.code === "unavailable" && !retried) {
+      saving = false;
+      setTimeout(() => flush(true), 800 + Math.random() * 800);
+      return;
+    }
+    if (e && (e.code === "invalid_argument" || e.code === "revoked" || e.code === "not_granted")) docRef = null;
+    setSync("local");
+  }
+  saving = false;
+  if (pendingSave) { pendingSave = false; flush(); }
+}
+function setSync(s) {
+  syncStatus = s;
+  const el = document.getElementById("sync");
+  if (el) el.textContent = s === "synced" ? "Synced to your account" : "Saved on this device";
+}
+function withTimeout(p, ms) { return Promise.race([p, new Promise((_, rej) => setTimeout(() => rej({ code: "timeout" }), ms))]); }
+
+async function connect() {
+  if (!(window.claude && window.claude.use)) return;
+  try {
+    const [db, user] = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+    if (!db || !user) return;
+    const id = await user.id();
+    if (!id) return;
+    const ref = db.doc("data/users/" + id + "/progress");
+    const snap = await withTimeout(ref.get(), 10000);
+    docRef = ref;
+    const remote = snap.exists ? snap.data() : null;
+    if (remote && (remote.updatedAt || 0) >= (state.updatedAt || 0) && !inClue) {
+      state = Object.assign(defaultState(), JSON.parse(JSON.stringify(remote)));
+      saveLocal();
+      setSync("synced");
+      route();
+    } else if (state.updatedAt) {
+      flush();
+    } else {
+      setSync("synced");
+    }
+  } catch (e) { setSync("local"); }
+}
+
+// Every answered clue updates review timing and category accuracy.
+function record(clue, tier) {
+  const today = todayStr();
+  const cs = state.clues[clue.id] || { seen: 0, first: 0, box: 0 };
+  cs.seen++;
+  if (tier === 1) cs.first++;
+  Object.assign(cs, nextReview(cs.box, tier, today));
+  cs.last = tier;
+  state.clues[clue.id] = cs;
+  const ck = clue.final ? "fin" : clue.cat;
+  const cat = state.cats[ck] || { seen: 0, first: 0 };
+  cat.seen++;
+  if (tier === 1) cat.first++;
+  state.cats[ck] = cat;
+}
+function dueClues() {
+  const today = todayStr();
+  return Object.keys(state.clues).filter(id => CLUES[id] && state.clues[id].due <= today)
+    .sort((a, b) => state.clues[a].due.localeCompare(state.clues[b].due));
+}
+
+// ---------- Helpers ----------
+const $app = () => document.getElementById("app");
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+function money(n) { return (n < 0 ? "−$" : "$") + Math.abs(n).toLocaleString(); }
+function fmtDate(s) { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" }); }
+const TIER = {
+  1: { label: "First try", cls: "good", sq: "🟩" },
+  2: { label: "Got it with the hint", cls: "warn", sq: "🟨" },
+  3: { label: "Got it on multiple choice", cls: "orange", sq: "🟧" },
+  0: { label: "Missed", cls: "bad", sq: "🟥" },
+};
+function topbar(title, back) {
+  return `<header class="top">
+    ${back ? `<button class="back" id="back" aria-label="Back">‹ Back</button>` : `<div class="logo">Clueboard</div>`}
+    ${title ? `<div class="toptitle">${esc(title)}</div>` : `<div class="chip">🔥 ${streak(state.daily, todayStr())}-day streak</div>`}
+  </header>`;
+}
+function wireBack(fn) { const b = document.getElementById("back"); if (b) b.onclick = fn || (() => go("home")); }
+function go(view) {
+  if (location.hash.slice(1) === view || (view === "home" && !location.hash)) route();
+  else location.hash = view === "home" ? "" : view;
+}
+function dots(stage) { return [1, 2, 3].map(i => `<span class="dot ${i < stage ? "past" : i === stage ? "on" : ""}"></span>`).join(""); }
+
+// ---------- The core clue mechanic: type → hint → multiple choice ----------
+function cluePanel(el, clue, o, onDone) {
+  inClue = true;
+  let stage = 1, msg = "", attempts = [], choices = null, result = null, overridden = false;
+
+  function draw() {
+    let h = `<div class="cluehead"><span>${esc(o.label || clue.catName)}</span><span class="dots" aria-label="Step ${stage} of 3">${dots(stage)}</span></div>
+      <div class="clue">${esc(clue.q)}</div>`;
+    if (stage >= 2) h += `<div class="hint"><b>Hint</b> ${esc(clue.hint)}</div>`;
+    if (msg) h += `<div class="msg">${msg}</div>`;
+    if (stage < 3) {
+      h += `<form id="ansform" class="stack" autocomplete="off">
+        <label class="sr" for="ans">Your response</label>
+        <input class="ans" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"
+          placeholder="${stage === 1 ? "Type your response" : "Try again with the hint"}">
+        <div class="row">
+          <button type="button" class="btn ghost" id="pass">${stage === 1 ? "Show hint" : "Show choices"}</button>
+          <button type="submit" class="btn">Answer</button>
+        </div>
+        ${o.note ? `<p class="fine">${esc(o.note)}</p>` : ""}
+      </form>`;
+    } else {
+      if (!choices) choices = shuffle([clue.a].concat(clue.mc));
+      h += `<div class="mc">${choices.map((c, i) => `<button class="choice" data-i="${i}">${esc(c)}</button>`).join("")}</div>`;
+    }
+    el.innerHTML = h;
+    if (stage < 3) {
+      const input = document.getElementById("ans");
+      setTimeout(() => { try { input.focus(); } catch (e) { } }, 50);
+      document.getElementById("ansform").onsubmit = e => {
+        e.preventDefault();
+        const v = input.value.trim();
+        if (!v) { input.focus(); return; }
+        attempts.push({ stage, text: v });
+        if (isMatch(v, clue)) return done(stage);
+        msg = stage === 1 ? `“${esc(v)}” isn't it. Here's a hint.` : `“${esc(v)}” isn't it either. Pick from these.`;
+        stage++;
+        draw();
+      };
+      document.getElementById("pass").onclick = () => { msg = ""; stage++; draw(); };
+    } else {
+      el.querySelectorAll(".choice").forEach(b => b.onclick = () => {
+        const pick = choices[+b.dataset.i];
+        attempts.push({ stage: 3, text: pick });
+        done(pick === clue.a ? 3 : 0);
+      });
+    }
+  }
+
+  function done(tier) {
+    result = tier;
+    const t = TIER[result];
+    const typed = attempts.filter(a => a.stage < 3 && a.stage < (result || 4));
+    let h = `<div class="cluehead"><span>${esc(o.label || clue.catName)}</span></div>
+      <div class="clue small">${esc(clue.q)}</div>
+      <div class="result ${t.cls}">${t.label}${o.points ? `<span>${o.points(result)}</span>` : ""}</div>
+      <div class="answer"><span>Correct response</span><b>${esc(clue.a)}</b></div>`;
+    if (attempts.length) h += `<p class="fine">You answered: ${attempts.map(a => esc(a.text)).join(" → ")}</p>`;
+    if (typed.length && !overridden) {
+      h += `<button class="btn ghost" id="ovr">I was right with “${esc(typed[0].text)}”. Count it.</button>`;
+    }
+    h += `<button class="btn" id="cont">${esc(o.cont || "Continue")}</button>`;
+    el.innerHTML = h;
+    const ovr = document.getElementById("ovr");
+    if (ovr) ovr.onclick = () => { overridden = true; done(typed[0].stage); };
+    document.getElementById("cont").onclick = () => {
+      inClue = false;
+      record(clue, result);
+      onDone(result);
+    };
+  }
+  draw();
+}
+
+// ---------- Home ----------
+function viewHome() {
+  const today = todayStr(), rec = state.daily[today];
+  const due = dueClues().length, b = state.board, m = state.boardMix, p = prefs();
+  const resume = x => `Resume · ${Object.keys(x.used).length} of 30 played · ${money(x.score)}`;
+  $app().innerHTML = topbar() + `
+    <button class="card hero" id="goDaily">
+      <div class="eyebrow">Daily clue · ${esc(fmtDate(today))}</div>
+      <h2>${rec ? TIER[rec.tier].sq + " " + TIER[rec.tier].label : "Today's clue is ready"}</h2>
+      <p>${rec ? "Come back tomorrow for a new one, or share today's result." : "One clue a day. Type it, use a hint, or fall back to multiple choice."}</p>
+    </button>
+    <div class="grid2">
+      <button class="card" id="goBoard"><h2>Tai's board</h2><p>${b ? resume(b) : `From the ${p.mine.length >= 6 ? p.mine.length : "all"} categories you picked`}</p></button>
+      <button class="card" id="goMixed"><h2>Mixed board</h2><p>${m ? resume(m) : `For Tai & Nico · ${p.mixedBible ? "at most " + p.mixedBible + (p.mixedBible > 1 ? " Bible categories" : " Bible category") : "no Bible categories"}`}</p></button>
+    </div>
+    <button class="link" id="goPrefs">Choose board categories</button>
+    <div class="grid2">
+      <button class="card" id="goDrill"><h2>Drill</h2><p>Practice one category</p></button>
+      <button class="card" id="goReview"><h2>Review ${due ? `<span class="badge">${due}</span>` : ""}</h2><p>${due ? "Clues due to come back" : "Nothing due right now"}</p></button>
+    </div>
+    <button class="card" id="goStats"><h2>Stats</h2><p>Streak, accuracy by category, best boards</p></button>
+    <p class="fine center" id="sync">${syncStatus === "synced" ? "Synced to your account" : "Saved on this device"}</p>`;
+  document.getElementById("goDaily").onclick = () => go("daily");
+  document.getElementById("goBoard").onclick = () => go("board");
+  document.getElementById("goMixed").onclick = () => go("mixed");
+  document.getElementById("goPrefs").onclick = () => go("boards");
+  document.getElementById("goDrill").onclick = () => go("drill");
+  document.getElementById("goReview").onclick = () => go("review");
+  document.getElementById("goStats").onclick = () => go("stats");
+}
+
+// ---------- Daily ----------
+function viewDaily() {
+  const today = todayStr(), rec = state.daily[today], clue = (rec && CLUES[rec.id]) || dailyClue(today);
+  if (!rec) {
+    $app().innerHTML = topbar("Daily clue", true) + `<div class="panel" id="panel"></div>`;
+    wireBack();
+    cluePanel(document.getElementById("panel"), clue, { label: clue.catName, cont: "See today's result" }, tier => {
+      state.daily[today] = { id: clue.id, tier };
+      commit();
+      viewDaily();
+    });
+    return;
+  }
+  const t = TIER[rec.tier], s = streak(state.daily, today);
+  const week = [];
+  for (let i = 6; i >= 0; i--) { const d = addDays(today, -i); const r = state.daily[d]; week.push(`<div class="day"><span>${r ? TIER[r.tier].sq : "⬜"}</span><small>${esc(fmtDate(d).split(",")[0])}</small></div>`); }
+  const share = `Clueboard daily · ${fmtDate(today)}\n${t.sq} ${t.label}\n🔥 ${s}-day streak`;
+  $app().innerHTML = topbar("Daily clue", true) + `
+    <div class="panel">
+      <div class="cluehead"><span>${esc(clue.catName)}</span></div>
+      <div class="clue small">${esc(clue.q)}</div>
+      <div class="result ${t.cls}">${t.label}</div>
+      <div class="answer"><span>Correct response</span><b>${esc(clue.a)}</b></div>
+    </div>
+    <div class="card flat"><div class="week">${week.join("")}</div><p class="center">🔥 ${s}-day streak</p></div>
+    <button class="btn" id="share">Copy result to share</button>
+    <textarea id="sharetext" class="sharetext" readonly hidden>${esc(share)}</textarea>
+    <p class="fine center">A new clue unlocks at midnight.</p>`;
+  wireBack();
+  document.getElementById("share").onclick = async e => {
+    try { await navigator.clipboard.writeText(share); e.target.textContent = "Copied. Paste it in your texts."; }
+    catch (err) { const ta = document.getElementById("sharetext"); ta.hidden = false; ta.select(); e.target.textContent = "Copy the text below"; }
+  };
+}
+
+// ---------- Board ----------
+// For each dollar value, pick the clue in this category you've seen least (ties broken at random).
+function pickSet(k) {
+  const seenN = id => (state.clues[id] && state.clues[id].seen) || 0;
+  return [1, 2, 3, 4, 5].map(v => shuffle(CAT_BY_KEY[k].ids.filter(id => CLUES[id].v === v))
+    .sort((a, b) => seenN(a) - seenN(b))[0]);
+}
+// Two kinds of board: Tai's (only the categories he picks) and Mixed (everything, with few or no Bible categories).
+const BIBLE = ["ot", "nt", "books", "bwomen", "kings", "parable", "bart"];
+const DEFAULT_MINE = BIBLE.concat(["ush", "wh", "anc", "med", "pres", "chief", "roy", "rev", "ww2", "cw", "women", "exp", "lost"]);
+let boardMode = "mine";
+const BK = () => boardMode === "mixed" ? "boardMix" : "board";
+function prefs() {
+  if (!state.prefs) state.prefs = {};
+  const p = state.prefs;
+  if (!Array.isArray(p.mine)) p.mine = DEFAULT_MINE.slice();
+  if (typeof p.mixedBible !== "number") p.mixedBible = 1;
+  p.mine = p.mine.filter(k => CAT_BY_KEY[k]);
+  return p;
+}
+const isBibleFinal = id => /Bible|Biblical/.test(CLUES[id].catName);
+function viewBoardPrefs() {
+  const p = prefs();
+  const row = c => `<label class="checkrow"><input type="checkbox" data-k="${c.k}" ${p.mine.includes(c.k) ? "checked" : ""}><span>${esc(c.n)}</span><small>${c.ids.length} clues</small></label>`;
+  const bib = CATS.filter(c => BIBLE.includes(c.k)), other = CATS.filter(c => !BIBLE.includes(c.k));
+  const opt = n => n === 0 ? "None" : "At most " + n;
+  $app().innerHTML = topbar("Board categories", true) + `
+    <h3>Mixed board</h3>
+    <p class="fine">For playing with Nico. It draws from every category; choose how many Bible categories one board can include.</p>
+    <div class="seg mt">${[0, 1, 2].map(n => `<button data-n="${n}" class="${p.mixedBible === n ? "on" : ""}">${opt(n)}</button>`).join("")}</div>
+    <h3>Tai's board</h3>
+    <p class="fine" id="mineCount"></p>
+    <div class="row mt"><button class="btn ghost small" id="allBible">Add all Bible</button><button class="btn ghost small" id="clearAll">Clear all</button></div>
+    <h4 class="sub">Bible</h4><div class="stack">${bib.map(row).join("")}</div>
+    <h4 class="sub">Everything else</h4><div class="stack">${other.map(row).join("")}</div>
+    <p class="fine mt">Changes apply the next time you start a new board.</p>`;
+  wireBack();
+  const count = () => {
+    const n = p.mine.length;
+    document.getElementById("mineCount").textContent = n >= 6
+      ? `${n} categories picked. Each board uses 6 of them, favoring the ones you've seen least.`
+      : `${n} picked. Pick at least 6; until then, Tai's board draws from every category.`;
+  };
+  count();
+  $app().querySelectorAll(".seg button").forEach(x => x.onclick = () => { p.mixedBible = +x.dataset.n; commit(); viewBoardPrefs(); });
+  $app().querySelectorAll(".checkrow input").forEach(i => i.onchange = () => {
+    const k = i.dataset.k;
+    p.mine = i.checked ? p.mine.filter(x => x !== k).concat([k]) : p.mine.filter(x => x !== k);
+    commit(); count();
+  });
+  document.getElementById("allBible").onclick = () => { p.mine = p.mine.filter(k => !BIBLE.includes(k)).concat(BIBLE); commit(); viewBoardPrefs(); };
+  document.getElementById("clearAll").onclick = () => { p.mine = []; commit(); viewBoardPrefs(); };
+}
+function newBoard() {
+  const p = prefs();
+  const unseen = k => CAT_BY_KEY[k].ids.filter(id => !state.clues[id]).length;
+  const seen = k => (state.cats[k] && state.cats[k].seen) || 0;
+  const all = CATS.map(c => c.k);
+  const pool = boardMode === "mine" && p.mine.length >= 6 ? p.mine.slice() : all;
+  const ranked = shuffle(pool).sort((x, y) => unseen(y) - unseen(x) || seen(x) - seen(y));
+  let cats;
+  if (boardMode === "mixed") {
+    // Mostly non-Bible; Bible categories are capped, and ranked by least-played so the mix stays broad
+    const other = shuffle(ranked.filter(k => !BIBLE.includes(k))).sort((x, y) => seen(x) - seen(y));
+    const bib = ranked.filter(k => BIBLE.includes(k)).slice(0, Math.min(p.mixedBible, Math.floor(Math.random() * (p.mixedBible + 1))));
+    cats = shuffle(bib.concat(other.slice(0, 6 - bib.length)));
+  } else cats = ranked.slice(0, 6);
+  const grid = {};
+  cats.forEach(k => { grid[k] = pickSet(k); });
+  const ddPool = [];
+  cats.forEach(k => grid[k].slice(1).forEach(id => ddPool.push(id)));
+  const recentFinals = state.games.slice(-4).map(g => g.final);
+  const okFinal = id => boardMode !== "mixed" || p.mixedBible > 0 || !isBibleFinal(id);
+  const fresh = FINAL_IDS.filter(id => !state.clues[id] && okFinal(id));
+  const finals = fresh.length ? fresh : FINAL_IDS.filter(id => !recentFinals.includes(id) && okFinal(id));
+  state[BK()] = { mode: boardMode, cats, grid, used: {}, score: 0, dd: shuffle(ddPool)[0], final: shuffle(finals.length ? finals : FINAL_IDS)[0], first: 0, played: 0 };
+  commit();
+}
+function viewBoard() {
+  if (!state[BK()]) newBoard();
+  const b = state[BK()], n = Object.keys(b.used).length;
+  let grid = b.cats.map(k => `<div class="cat">${esc(CAT_BY_KEY[k].n)}</div>`).join("");
+  for (let r = 0; r < 5; r++) b.cats.forEach(k => {
+    const id = b.grid ? b.grid[k][r] : CAT_BY_KEY[k].ids[r], used = id in b.used;
+    grid += `<button class="cell ${used ? "used " + TIER[b.used[id]].cls : ""}" data-id="${id}" ${used ? "disabled aria-label='played'" : ""}>${used ? "" : "$" + (r + 1) * 200}</button>`;
+  });
+  $app().innerHTML = topbar(boardMode === "mixed" ? "Mixed board" : "Tai's board", true) + `
+    <div class="scorebar"><div><small>Score</small><b class="${b.score < 0 ? "neg" : ""}">${money(b.score)}</b></div><div><small>Played</small><b>${n}/30</b></div></div>
+    <div class="board">${grid}</div>
+    <div class="stack mt">
+      <button class="btn ${n < 30 ? "ghost" : ""}" id="final">${n < 30 ? "Skip to the final round" : "Play the final round"}</button>
+      <button class="link" id="restart">Start a new board</button>
+    </div>
+    <div class="legend"><span><i class="good"></i>First try</span><span><i class="warn"></i>Hint</span><span><i class="orange"></i>Choices</span><span><i class="bad"></i>Missed</span></div>`;
+  wireBack();
+  $app().querySelectorAll(".cell:not(.used)").forEach(c => c.onclick = () => openBoardClue(c.dataset.id));
+  document.getElementById("final").onclick = openFinal;
+  document.getElementById("restart").onclick = () => sheet("Start a new board?", "Your current board and score will be thrown away.", "New board", () => { state[BK()] = null; viewBoard(); });
+}
+function overlay(html) {
+  const o = document.createElement("div");
+  o.className = "overlay";
+  o.innerHTML = `<div class="wrap">${html}</div>`;
+  document.body.appendChild(o);
+  document.body.classList.add("locked");
+  return { el: o, close: () => { o.remove(); document.body.classList.remove("locked"); } };
+}
+function sheet(title, body, okLabel, onOk) {
+  const s = overlay(`<div class="sheet"><h2>${esc(title)}</h2><p>${esc(body)}</p><div class="row"><button class="btn ghost" id="sNo">Cancel</button><button class="btn" id="sOk">${esc(okLabel)}</button></div></div>`);
+  s.el.classList.add("dim");
+  s.el.querySelector("#sNo").onclick = s.close;
+  s.el.querySelector("#sOk").onclick = () => { s.close(); onOk(); };
+}
+function openBoardClue(id) {
+  const b = state[BK()], clue = CLUES[id], value = clue.v * 200;
+  if (id === b.dd) return openDailyDouble(clue);
+  const o = overlay(`<div class="panel" id="op"></div>`);
+  cluePanel(o.el.querySelector("#op"), clue, {
+    label: `${clue.catName} · $${value}`,
+    points: t => "+" + money(boardPoints(value, t)),
+    cont: "Back to the board",
+  }, tier => {
+    b.used[id] = tier; b.played++; if (tier === 1) b.first++;
+    b.score += boardPoints(value, tier);
+    commit(); o.close(); viewBoard();
+  });
+}
+function wagerScreen(o, title, sub, max, min, label, onGo) {
+  o.el.querySelector(".wrap").innerHTML = `<div class="panel center">
+    <div class="bigtitle">${esc(title)}</div><p>${sub}</p>
+    <form id="wf" class="stack">
+      <label for="wager" class="fine">Your wager (${money(min)} to ${money(max)})</label>
+      <input class="ans center" id="wager" type="number" inputmode="numeric" min="${min}" max="${max}" step="1" value="${Math.min(max, Math.max(min, 1000))}">
+      <p class="msg" id="werr" hidden></p>
+      <button class="btn" type="submit">${esc(label)}</button>
+    </form></div>`;
+  o.el.querySelector("#wf").onsubmit = e => {
+    e.preventDefault();
+    const w = Math.round(Number(o.el.querySelector("#wager").value));
+    if (!(w >= min && w <= max)) { const er = o.el.querySelector("#werr"); er.hidden = false; er.textContent = `Enter a number from ${min} to ${max}.`; return; }
+    onGo(w);
+  };
+}
+function openDailyDouble(clue) {
+  const b = state[BK()], max = Math.max(b.score, 1000);
+  const o = overlay("");
+  wagerScreen(o, "Daily Double", `Category: <b>${esc(clue.catName)}</b><br>You have ${money(b.score)}. Wager up to ${money(max)}.`, max, 5, "See the clue", w => {
+    o.el.querySelector(".wrap").innerHTML = `<div class="panel" id="op"></div>`;
+    cluePanel(o.el.querySelector("#op"), clue, {
+      label: `Daily Double · ${money(w)}`,
+      note: "Only a first-try answer wins the wager. The hint and choices are for practice.",
+      points: t => (t === 1 ? "+" : "−") + money(w).replace("−", ""),
+      cont: "Back to the board",
+    }, tier => {
+      b.used[clue.id] = tier; b.played++; if (tier === 1) b.first++;
+      b.score += tier === 1 ? w : -w;
+      commit(); o.close(); viewBoard();
+    });
+  });
+}
+function openFinal() {
+  const b = state[BK()], clue = CLUES[b.final], max = Math.max(b.score, 0);
+  const o = overlay("");
+  const play = w => {
+    o.el.querySelector(".wrap").innerHTML = `<div class="panel" id="op"></div>`;
+    cluePanel(o.el.querySelector("#op"), clue, {
+      label: `Final · ${clue.catName}`,
+      note: w ? "Only a first-try answer wins your wager." : "",
+      points: w ? (t => (t === 1 ? "+" : "−") + money(w)) : null,
+      cont: "See your final score",
+    }, tier => {
+      b.score += w ? (tier === 1 ? w : -w) : 0;
+      if (tier === 1) b.first++;
+      b.played++;
+      const game = { date: todayStr(), score: b.score, first: b.first, played: b.played, final: b.final, mode: boardMode };
+      state.games = state.games.concat([game]).slice(-30);
+      const isBest = state.best === null || b.score > state.best;
+      if (isBest) state.best = b.score;
+      state[BK()] = null;
+      commit(); o.close();
+      viewGameOver(game, isBest);
+    });
+  };
+  if (max <= 0) {
+    o.el.querySelector(".wrap").innerHTML = `<div class="panel center"><div class="bigtitle">Final round</div><p>Category: <b>${esc(clue.catName)}</b></p><p>You need money in the bank to wager, so this one's for practice.</p><button class="btn" id="go">See the clue</button></div>`;
+    o.el.querySelector("#go").onclick = () => play(0);
+  } else {
+    wagerScreen(o, "Final round", `Category: <b>${esc(clue.catName)}</b><br>You have ${money(b.score)}.`, max, 0, "See the clue", play);
+  }
+}
+function viewGameOver(g, isBest) {
+  $app().innerHTML = topbar("Game over", true) + `
+    <div class="panel center">
+      <div class="eyebrow">Final score</div>
+      <div class="bignum ${g.score < 0 ? "neg" : ""}">${money(g.score)}</div>
+      ${isBest ? `<div class="result good">New personal best</div>` : `<p>Best so far: ${money(state.best)}</p>`}
+      <p>${g.first} of ${g.played} right on the first try</p>
+    </div>
+    <div class="stack"><button class="btn" id="again">Play another board</button><button class="btn ghost" id="home">Home</button></div>`;
+  wireBack();
+  document.getElementById("again").onclick = () => go(boardMode === "mixed" ? "mixed" : "board");
+  document.getElementById("home").onclick = () => go("home");
+}
+
+// ---------- Drill & review: a run of clues back to back ----------
+function runSet(ids, title, back) {
+  const results = [];
+  let i = 0;
+  const step = () => {
+    if (i >= ids.length) return summary();
+    const clue = CLUES[ids[i]];
+    $app().innerHTML = topbar(title, true) + `<p class="progress">Clue ${i + 1} of ${ids.length}</p><div class="panel" id="panel"></div>`;
+    wireBack(() => { inClue = false; go(back); });
+    cluePanel(document.getElementById("panel"), clue, { label: `${clue.catName} · $${clue.v * 200}`, cont: i + 1 < ids.length ? "Next clue" : "Finish" }, tier => {
+      results.push(tier); commit(); i++; step();
+    });
+  };
+  const summary = () => {
+    const first = results.filter(t => t === 1).length;
+    $app().innerHTML = topbar(title, true) + `
+      <div class="panel center"><div class="eyebrow">Done</div><div class="bignum">${first}/${results.length}</div><p>right on the first try</p>
+      <div class="squares">${results.map(t => TIER[t].sq).join(" ")}</div></div>
+      <div class="stack"><button class="btn" id="again">Back to ${back === "drill" ? "categories" : "home"}</button></div>`;
+    wireBack(() => go(back));
+    document.getElementById("again").onclick = () => go(back === "drill" ? "drill" : "home");
+  };
+  step();
+}
+function viewDrill() {
+  const rows = CATS.map(c => {
+    const s = state.cats[c.k];
+    const pct = s && s.seen ? Math.round(100 * s.first / s.seen) : null;
+    return `<button class="catrow" data-k="${c.k}"><span>${esc(c.n)}</span><span class="pct">${pct === null ? "New" : pct + "% first try"}</span><span class="bar"><i style="width:${pct || 0}%"></i></span></button>`;
+  }).join("");
+  $app().innerHTML = topbar("Drill a category", true) + `<p class="fine">Five clues from $200 to $1000, easiest first, picking ones you've seen least.</p><div class="stack">${rows}</div>`;
+  wireBack();
+  $app().querySelectorAll(".catrow").forEach(r => r.onclick = () => runSet(pickSet(r.dataset.k), CAT_BY_KEY[r.dataset.k].n, "drill"));
+}
+function viewReview() {
+  const due = dueClues();
+  if (!due.length) {
+    $app().innerHTML = topbar("Review", true) + `<div class="panel center"><div class="bigtitle">All caught up</div>
+      <p>Clues you've seen come back here on a schedule. Miss one and it returns tomorrow. Get it on the first try and it waits longer each time: 2 days, 4, 7, 15, then 30.</p></div>
+      <button class="btn" id="home">Home</button>`;
+    wireBack();
+    document.getElementById("home").onclick = () => go("home");
+    return;
+  }
+  runSet(due.slice(0, 10), "Review", "home");
+}
+
+// ---------- Stats ----------
+function viewStats() {
+  const today = todayStr();
+  const days = Object.keys(state.daily).length;
+  const dailyFirst = Object.values(state.daily).filter(r => r.tier === 1).length;
+  let seen = 0, first = 0;
+  Object.values(state.clues).forEach(c => { seen += c.seen; first += c.first; });
+  const rows = CATS.map(c => ({ c, s: state.cats[c.k] })).filter(x => x.s && x.s.seen)
+    .map(x => ({ n: x.c.n, pct: Math.round(100 * x.s.first / x.s.seen), seen: x.s.seen }))
+    .sort((a, b) => a.pct - b.pct);
+  const games = state.games.slice(-5).reverse();
+  $app().innerHTML = topbar("Stats", true) + `
+    <div class="tiles">
+      <div class="tile"><b>${streak(state.daily, today)}</b><small>Day streak</small></div>
+      <div class="tile"><b>${days ? Math.round(100 * dailyFirst / days) + "%" : "–"}</b><small>Daily first-try</small></div>
+      <div class="tile"><b>${seen ? Math.round(100 * first / seen) + "%" : "–"}</b><small>All clues first-try</small></div>
+      <div class="tile"><b>${state.best === null ? "–" : money(state.best)}</b><small>Best board</small></div>
+    </div>
+    <h3>By category <span class="fine">(weakest first)</span></h3>
+    ${rows.length ? `<div class="stack">${rows.map(r => `<div class="catrow static"><span>${esc(r.n)}</span><span class="pct">${r.pct}% · ${r.seen} played</span><span class="bar"><i style="width:${r.pct}%"></i></span></div>`).join("")}</div>`
+      : `<p class="fine">Play a few clues and your strongest and weakest categories show up here.</p>`}
+    <h3>Recent boards</h3>
+    ${games.length ? `<div class="stack">${games.map(g => `<div class="gamerow"><span>${esc(fmtDate(g.date))}</span><span>${g.first}/${g.played} first try</span><b class="${g.score < 0 ? "neg" : ""}">${money(g.score)}</b></div>`).join("")}</div>`
+      : `<p class="fine">No finished boards yet.</p>`}`;
+  wireBack();
+}
+
+// ---------- Routing ----------
+const VIEWS = { home: viewHome, daily: viewDaily, board: () => { boardMode = "mine"; viewBoard(); }, mixed: () => { boardMode = "mixed"; viewBoard(); }, boards: viewBoardPrefs, drill: viewDrill, review: viewReview, stats: viewStats };
+function route() {
+  document.querySelectorAll(".overlay").forEach(o => o.remove());
+  document.body.classList.remove("locked");
+  inClue = false;
+  const v = location.hash.slice(1);
+  (VIEWS[v] || viewHome)();
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+route();
+connect();
+if (!(window.claude && window.claude.use)) setTimeout(connect, 1500);
+
+</script>
+</body>
+</html>
